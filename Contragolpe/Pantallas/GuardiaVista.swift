@@ -1,0 +1,67 @@
+import Nucleo
+import SwiftUI
+
+/// Cómo poner una red social en guardia con Atajos. La app no puede hacerlo sola: iOS pide que lo haga la persona.
+struct GuardiaVista: View {
+    @Environment(Estado.self) private var estado
+    @Environment(\.openURL) private var abrir
+
+    private let pasos = [
+        "En Atajos, abre Automatización y toca + para crear una nueva.",
+        "Elige «App» y selecciona una sola red social. Deja marcado «Se abre».",
+        "Marca «Ejecutar inmediatamente» y toca «Siguiente».",
+        "Crea un atajo nuevo y busca la acción «Dar un contragolpe».",
+        "En la acción, elige la misma red social. Guarda.",
+        "Ábrela. Debería salir una lección.",
+    ]
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section {
+                    Text("Cuando vayas a abrir una red social, saldrá antes una lección de un minuto. Al acabar decides si entras o no.")
+                }
+                let vistas = ultimas
+                if !vistas.isEmpty {
+                    Section("En guardia") {
+                        ForEach(vistas, id: \.app) { v in
+                            LabeledContent(v.app == .otra ? "Otra app" : v.app.nombre) {
+                                Text(v.fecha, format: .relative(presentation: .named))
+                            }
+                        }
+                    }
+                }
+                Section {
+                    ForEach(Array(pasos.enumerated()), id: \.offset) { i, p in
+                        HStack(alignment: .firstTextBaseline, spacing: 14) {
+                            Text("\(i + 1)").font(.cartel(.title2)).frame(minWidth: 22, alignment: .leading)
+                            Text(p)
+                        }
+                        .accessibilityElement(children: .combine)
+                    }
+                    Button("Abrir Atajos", systemImage: "arrow.up.forward.app") {
+                        if let u = URL(string: "shortcuts://create-automation") { abrir(u) }
+                    }
+                    .accessibilityIdentifier("guardia.atajos")
+                } header: {
+                    Text("Cómo se pone")
+                } footer: {
+                    Text("Hay que repetirlo con cada app. Los nombres pueden cambiar un poco según tu versión de iOS. Para quitarla, borra la automatización en Atajos.")
+                }
+                Section {
+                    Button("Probar cómo queda") { estado.recibir(.otra) }.accessibilityIdentifier("guardia.probar")
+                } footer: {
+                    Text("Contragolpe no bloquea nada ni sabe qué haces en otras apps. Solo sabe que ha saltado la automatización que tú has creado.")
+                }
+            }
+            .navigationTitle("Guardia")
+        }
+    }
+
+    /// La última vez que saltó cada app.
+    private var ultimas: [Golpe] {
+        var u: [AppVigilada: Golpe] = [:]
+        for g in estado.progreso.golpes { u[g.app] = g }
+        return u.values.sorted { $0.fecha > $1.fecha }
+    }
+}

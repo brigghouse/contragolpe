@@ -1,0 +1,1565 @@
+{
+ "temas": [
+  {
+   "id": "redes",
+   "nombre": "Cómo te enganchan",
+   "simbolo": "hook"
+  },
+  {
+   "id": "mente",
+   "nombre": "Trampas de la mente",
+   "simbolo": "brain"
+  },
+  {
+   "id": "ciencia",
+   "nombre": "Ciencia de diario",
+   "simbolo": "atom"
+  },
+  {
+   "id": "historia",
+   "nombre": "Historia",
+   "simbolo": "building.columns"
+  },
+  {
+   "id": "dinero",
+   "nombre": "Dinero",
+   "simbolo": "eurosign"
+  },
+  {
+   "id": "seguridad",
+   "nombre": "Seguridad digital",
+   "simbolo": "lock"
+  },
+  {
+   "id": "palabras",
+   "nombre": "Palabras",
+   "simbolo": "textformat"
+  },
+  {
+   "id": "mundo",
+   "nombre": "El mundo",
+   "simbolo": "globe.europe.africa"
+  }
+ ],
+ "lecciones": [
+  {
+   "id": "scroll-infinito",
+   "tema": "redes",
+   "titulo": "¿Quién inventó que nunca se acabe?",
+   "cartas": [
+    {
+     "texto": "Antes, las webs tenían páginas. Al llegar abajo había que pulsar «Siguiente», y en ese hueco podías parar."
+    },
+    {
+     "dato": "2006",
+     "texto": "Ese año, el diseñador Aza Raskin ideó el scroll infinito: el contenido se carga solo y el final desaparece."
+    },
+    {
+     "texto": "Raskin ha contado después que se arrepiente. Sin un final, el cerebro no recibe ninguna señal de que ya basta."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué quitó el scroll infinito?",
+    "correcta": "El momento natural para parar",
+    "otras": [
+     "La publicidad entre publicaciones",
+     "La necesidad de tener una cuenta"
+    ],
+    "porque": "El final de página era una pausa. Sin ella, parar depende solo de tu voluntad."
+   },
+   "fuentes": [
+    {
+     "texto": "BBC Panorama, «Social media apps are deliberately addictive to users», 2018",
+     "enlace": "https://www.bbc.com/news/technology-44640959"
+    }
+   ]
+  },
+  {
+   "id": "recompensa-variable",
+   "tema": "redes",
+   "titulo": "Tu móvil y una tragaperras",
+   "cartas": [
+    {
+     "texto": "Si una palanca da siempre premio, la usas cuando lo necesitas. Si lo da a veces y sin avisar, cuesta mucho más soltarla."
+    },
+    {
+     "dato": "1957",
+     "texto": "Ferster y Skinner lo describieron en un libro entero: la recompensa variable crea las conductas más persistentes."
+    },
+    {
+     "texto": "Al deslizar para actualizar no sabes si saldrá algo bueno. Esa duda es la que te hace repetir."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué recompensa engancha más?",
+    "correcta": "La que llega a veces, sin saber cuándo",
+    "otras": [
+     "La que llega siempre",
+     "La que llega a una hora fija"
+    ],
+    "porque": "La incertidumbre mantiene la conducta aunque la mayoría de las veces no haya premio."
+   },
+   "fuentes": [
+    {
+     "texto": "C. B. Ferster y B. F. Skinner, «Schedules of Reinforcement», 1957"
+    }
+   ]
+  },
+  {
+   "id": "una-pausa",
+   "tema": "redes",
+   "titulo": "Una pausa cambia lo que haces",
+   "cartas": [
+    {
+     "texto": "Unos investigadores pusieron una pausa corta antes de abrir las redes: esperar un momento y poder echarse atrás."
+    },
+    {
+     "dato": "36 %",
+     "texto": "De cada cien intentos, en unos 36 la persona cerró la app al ver la pausa."
+    },
+    {
+     "dato": "57 %",
+     "texto": "Tras seis semanas, las 280 personas del estudio abrían esas apps un 57 % menos."
+    },
+    {
+     "texto": "Lo que más ayudó no fue el mensaje. Fue tener delante un botón para no entrar."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué parte de la pausa funcionó mejor?",
+    "correcta": "Poder decir que no en ese momento",
+    "otras": [
+     "Leer un mensaje para reflexionar",
+     "El color de la pantalla"
+    ],
+    "porque": "Muchas veces abrimos la app sin decidirlo. Preguntar basta para decidir."
+   },
+   "fuentes": [
+    {
+     "texto": "Grüning, Riedel y Lorenz-Spreen, PNAS, 2023",
+     "enlace": "https://doi.org/10.1073/pnas.2213114120"
+    }
+   ]
+  },
+  {
+   "id": "movil-a-la-vista",
+   "tema": "redes",
+   "titulo": "¿Distrae un móvil apagado?",
+   "cartas": [
+    {
+     "texto": "En 2017, un estudio pidió a varias personas que resolvieran pruebas con el móvil en la mesa, en el bolso o en otra sala."
+    },
+    {
+     "texto": "Con el móvil en otra sala salieron algo mejor, aunque nadie lo tocara."
+    },
+    {
+     "texto": "Ojo: otros equipos han repetido la prueba y no siempre sale. El efecto, si existe, es pequeño."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué se puede afirmar hoy?",
+    "correcta": "Que hay indicios, pero los resultados no siempre se repiten",
+    "otras": [
+     "Que está demostrado sin dudas",
+     "Que es mentira"
+    ],
+    "porque": "Un solo estudio llamativo no cierra una pregunta. Que otros lo repitan, sí ayuda."
+   },
+   "fuentes": [
+    {
+     "texto": "Ward y otros, «Brain Drain», Journal of the Association for Consumer Research, 2017",
+     "enlace": "https://doi.org/10.1086/691462"
+    }
+   ]
+  },
+  {
+   "id": "notificacion",
+   "tema": "redes",
+   "titulo": "El aviso que no miras",
+   "cartas": [
+    {
+     "texto": "Suena el móvil. No lo coges. ¿Has perdido algo?"
+    },
+    {
+     "texto": "En un experimento, quienes recibían avisos sin mirarlos cometían más fallos en una tarea de atención que quienes no recibían nada."
+    },
+    {
+     "texto": "El aviso despierta una pregunta, «¿quién será?», y parte de tu atención se va a responderla."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Cuándo distrae una notificación?",
+    "correcta": "También cuando no la miras",
+    "otras": [
+     "Solo si la abres",
+     "Solo si es de alguien que conoces"
+    ],
+    "porque": "Silenciarla antes cuesta menos que resistirte después."
+   },
+   "fuentes": [
+    {
+     "texto": "Stothart, Mitchum y Yehnert, Journal of Experimental Psychology, 2015",
+     "enlace": "https://doi.org/10.1037/xhp0000100"
+    }
+   ]
+  },
+  {
+   "id": "patrones-oscuros",
+   "tema": "redes",
+   "titulo": "«No, prefiero pagar más»",
+   "cartas": [
+    {
+     "texto": "¿Has visto botones que te hacen sentir mal por decir que no? Es un diseño pensado para que elijas lo que les conviene."
+    },
+    {
+     "dato": "2010",
+     "texto": "Harry Brignull les puso nombre: patrones oscuros. Esconder la baja o preseleccionar casillas también lo son."
+    },
+    {
+     "texto": "En la Unión Europea, el Reglamento de Servicios Digitales prohíbe a las plataformas diseñar para engañar o manipular a quien las usa."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Cuál es un patrón oscuro?",
+    "correcta": "Que darse de baja cueste mucho más que apuntarse",
+    "otras": [
+     "Un botón grande y claro",
+     "Pedir confirmación antes de borrar algo"
+    ],
+    "porque": "Si entrar es un toque y salir son diez, no es un descuido."
+   },
+   "fuentes": [
+    {
+     "texto": "Reglamento (UE) 2022/2065, artículo 25",
+     "enlace": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+    }
+   ]
+  },
+  {
+   "id": "anclaje",
+   "tema": "mente",
+   "titulo": "El primer número manda",
+   "cartas": [
+    {
+     "texto": "Una ruleta trucada paraba en 10 o en 65. Después preguntaban qué porcentaje de países africanos estaba en la ONU."
+    },
+    {
+     "dato": "25 o 45",
+     "texto": "Quienes vieron un 10 dijeron, de media, 25. Quienes vieron un 65, 45. La ruleta no tenía nada que ver."
+    },
+    {
+     "texto": "Se llama anclaje. Por eso un precio tachado cambia lo que te parece barato."
+    }
+   ],
+   "pregunta": {
+    "texto": "Vas a negociar. ¿Qué hace la primera cifra?",
+    "correcta": "Arrastra las siguientes hacia ella",
+    "otras": [
+     "Nada, si las dos partes son adultas",
+     "Solo influye si es exacta"
+    ],
+    "porque": "Antes de escuchar una cifra, piensa la tuya."
+   },
+   "fuentes": [
+    {
+     "texto": "Tversky y Kahneman, Science, 1974",
+     "enlace": "https://doi.org/10.1126/science.185.4157.1124"
+    }
+   ]
+  },
+  {
+   "id": "supervivencia",
+   "tema": "mente",
+   "titulo": "Los aviones que no volvieron",
+   "cartas": [
+    {
+     "texto": "Segunda Guerra Mundial. Los bombarderos vuelven con agujeros en las alas y el fuselaje. ¿Dónde pones el blindaje?"
+    },
+    {
+     "texto": "El matemático Abraham Wald hizo ver la trampa: solo estaban mirando los aviones que volvieron."
+    },
+    {
+     "texto": "Los alcanzados en el motor no estaban en la muestra. Donde no había agujeros era donde más falta hacía blindar."
+    }
+   ],
+   "pregunta": {
+    "texto": "«Tres millonarios dejaron la universidad». ¿Qué falta?",
+    "correcta": "Los que la dejaron y no se hicieron ricos",
+    "otras": [
+     "Más millonarios",
+     "Saber qué estudiaban"
+    ],
+    "porque": "Se llama sesgo de supervivencia: solo se ve a quien llegó."
+   },
+   "fuentes": [
+    {
+     "texto": "A. Wald, «A Method of Estimating Plane Vulnerability Based on Damage of Survivors», 1943"
+    }
+   ]
+  },
+  {
+   "id": "monty-hall",
+   "tema": "mente",
+   "titulo": "Tres puertas y un coche",
+   "cartas": [
+    {
+     "texto": "Detrás de una puerta hay un coche; detrás de las otras dos, cabras. Eliges la 1."
+    },
+    {
+     "texto": "El presentador, que sabe dónde está el coche, abre la 3 y sale una cabra. ¿Cambias a la 2?"
+    },
+    {
+     "dato": "2 de 3",
+     "texto": "Cambiando ganas dos de cada tres veces. Tu primera elección acierta una de cada tres, y eso no cambia cuando abren otra puerta."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué conviene hacer?",
+    "correcta": "Cambiar de puerta",
+    "otras": [
+     "Quedarse con la primera",
+     "Da igual, es al 50 %"
+    ],
+    "porque": "El presentador nunca abre la del coche. Al abrir otra te está dando información."
+   },
+   "fuentes": [
+    {
+     "texto": "S. Selvin, «A Problem in Probability», The American Statistician, 1975"
+    }
+   ]
+  },
+  {
+   "id": "coste-hundido",
+   "tema": "mente",
+   "titulo": "Ya que he pagado…",
+   "cartas": [
+    {
+     "texto": "La película es mala, pero has pagado la entrada y te quedas. El dinero ya no vuelve: solo decides qué haces con la próxima hora."
+    },
+    {
+     "texto": "En un experimento, quienes pagaron el abono de teatro completo fueron a más obras en los meses siguientes que quienes lo compraron con descuento."
+    },
+    {
+     "texto": "El mismo teatro y las mismas obras. Solo cambiaba lo gastado."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué debería contar al decidir si sigues?",
+    "correcta": "Lo que ganas o pierdes desde ahora",
+    "otras": [
+     "Lo que ya has gastado",
+     "El tiempo que llevas"
+    ],
+    "porque": "Lo gastado es igual en las dos opciones, así que no sirve para elegir."
+   },
+   "fuentes": [
+    {
+     "texto": "Arkes y Blumer, «The Psychology of Sunk Cost», 1985",
+     "enlace": "https://doi.org/10.1016/0749-5978(85)90049-4"
+    }
+   ]
+  },
+  {
+   "id": "verdad-ilusoria",
+   "tema": "mente",
+   "titulo": "Repetir no lo hace verdad",
+   "cartas": [
+    {
+     "texto": "En 1977, unos investigadores leyeron frases ciertas y falsas a estudiantes, en tres sesiones separadas por dos semanas."
+    },
+    {
+     "texto": "Las frases que se repetían les parecían más ciertas cada vez, también las falsas."
+    },
+    {
+     "texto": "Lo familiar se procesa con menos esfuerzo, y esa facilidad se confunde con verdad. Un titular visto diez veces juega con ventaja."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Por qué parece cierto un bulo repetido?",
+    "correcta": "Porque nos resulta familiar",
+    "otras": [
+     "Porque alguien lo habrá comprobado",
+     "Porque los bulos usan palabras fáciles"
+    ],
+    "porque": "«Me suena» y «es verdad» son cosas distintas."
+   },
+   "fuentes": [
+    {
+     "texto": "Hasher, Goldstein y Toppino, 1977",
+     "enlace": "https://doi.org/10.1016/S0022-5371(77)80012-1"
+    }
+   ]
+  },
+  {
+   "id": "disponibilidad",
+   "tema": "mente",
+   "titulo": "Lo que recuerdas no es lo que más pasa",
+   "cartas": [
+    {
+     "texto": "En inglés, ¿hay más palabras que empiezan por K o que la llevan en tercer lugar?"
+    },
+    {
+     "texto": "La mayoría dice que empiezan por K. Son más las que la llevan en tercer lugar, pero cuesta más pensar en ellas."
+    },
+    {
+     "texto": "Juzgamos lo frecuente por lo fácil que nos viene a la cabeza. Y las noticias traen a la cabeza lo raro."
+    }
+   ],
+   "pregunta": {
+    "texto": "Tras ver un accidente de avión en las noticias, volar parece…",
+    "correcta": "Más peligroso de lo que es",
+    "otras": [
+     "Igual que antes",
+     "Más seguro"
+    ],
+    "porque": "El recuerdo es reciente y vivo; la estadística no ha cambiado."
+   },
+   "fuentes": [
+    {
+     "texto": "Tversky y Kahneman, «Availability», 1973",
+     "enlace": "https://doi.org/10.1016/0010-0285(73)90033-9"
+    }
+   ]
+  },
+  {
+   "id": "cielo-azul",
+   "tema": "ciencia",
+   "titulo": "¿Por qué el cielo es azul?",
+   "cartas": [
+    {
+     "texto": "La luz del Sol lleva todos los colores. Al entrar en el aire choca con moléculas mucho más pequeñas que su onda."
+    },
+    {
+     "dato": "4 veces",
+     "texto": "Esas moléculas dispersan la luz azul unas cuatro veces más que la roja."
+    },
+    {
+     "texto": "El azul rebota por todas partes y te llega desde todo el cielo. Al atardecer la luz cruza más aire, pierde el azul y queda el rojo."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Por qué es rojo el atardecer?",
+    "correcta": "La luz cruza más aire y pierde el azul por el camino",
+    "otras": [
+     "El Sol se enfría por la tarde",
+     "El mar refleja otro color"
+    ],
+    "porque": "Es el mismo efecto que hace azul el cielo a mediodía."
+   },
+   "fuentes": [
+    {
+     "texto": "NASA Space Place, «Why Is the Sky Blue?»",
+     "enlace": "https://spaceplace.nasa.gov/blue-sky/en/"
+    }
+   ]
+  },
+  {
+   "id": "estaciones",
+   "tema": "ciencia",
+   "titulo": "En enero estamos más cerca del Sol",
+   "cartas": [
+    {
+     "texto": "Mucha gente cree que en verano la Tierra está más cerca del Sol. A principios de enero es cuando más cerca está."
+    },
+    {
+     "dato": "23,4°",
+     "texto": "Es lo que está inclinado el eje de la Tierra. De ahí salen las estaciones."
+    },
+    {
+     "texto": "Medio año, el norte mira hacia el Sol: luz más directa y días más largos. El otro medio, le toca al sur."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Por qué hace calor en verano?",
+    "correcta": "Porque la luz llega más directa y el día dura más",
+    "otras": [
+     "Porque la Tierra está más cerca del Sol",
+     "Porque el Sol brilla más"
+    ],
+    "porque": "Si fuera por la distancia, sería verano a la vez en todo el planeta."
+   },
+   "fuentes": [
+    {
+     "texto": "NASA Space Place, «What Causes the Seasons?»",
+     "enlace": "https://spaceplace.nasa.gov/seasons/en/"
+    }
+   ]
+  },
+  {
+   "id": "hielo-flota",
+   "tema": "ciencia",
+   "titulo": "El hielo hace algo raro",
+   "cartas": [
+    {
+     "texto": "Casi todo se encoge al enfriarse y congelarse. El agua, al congelarse, se expande."
+    },
+    {
+     "dato": "9 %",
+     "texto": "Más o menos lo que crece. Por eso revienta una botella en el congelador y por eso el hielo flota."
+    },
+    {
+     "texto": "Si se hundiera, los lagos se congelarían desde el fondo. Al flotar, el hielo protege del frío al agua de abajo."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué parte de un iceberg queda bajo el agua?",
+    "correcta": "Casi un 90 %",
+    "otras": [
+     "La mitad",
+     "Un 10 %"
+    ],
+    "porque": "El hielo es solo un poco menos denso que el agua de mar, así que asoma poco."
+   },
+   "fuentes": [
+    {
+     "texto": "USGS, «Water Density»",
+     "enlace": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    }
+   ]
+  },
+  {
+   "id": "sol-pasado",
+   "tema": "ciencia",
+   "titulo": "El Sol que ves ya pasó",
+   "cartas": [
+    {
+     "texto": "La luz es rápida, pero no instantánea: recorre unos 300.000 kilómetros por segundo."
+    },
+    {
+     "dato": "8 min",
+     "texto": "Es lo que tarda en llegar desde el Sol. Lo ves como era hace ocho minutos y pico."
+    },
+    {
+     "texto": "Con las estrellas pasa lo mismo, pero en años. Mirar lejos es mirar atrás."
+    }
+   ],
+   "pregunta": {
+    "texto": "Si el Sol se apagara ahora, ¿cuándo lo notarías?",
+    "correcta": "Dentro de unos ocho minutos",
+    "otras": [
+     "Al instante",
+     "Mañana"
+    ],
+    "porque": "La última luz que salió seguiría de camino."
+   },
+   "fuentes": [
+    {
+     "texto": "NASA, «Sun: Facts»",
+     "enlace": "https://science.nasa.gov/sun/facts/"
+    }
+   ]
+  },
+  {
+   "id": "gps-relatividad",
+   "tema": "ciencia",
+   "titulo": "Einstein va en tu móvil",
+   "cartas": [
+    {
+     "texto": "El GPS calcula dónde estás midiendo cuánto tarda la señal de varios satélites. Necesita relojes casi perfectos."
+    },
+    {
+     "texto": "Pero arriba el tiempo va distinto. Por la velocidad, el reloj del satélite se atrasa. Por la menor gravedad, se adelanta más."
+    },
+    {
+     "dato": "38 µs",
+     "texto": "Son los microsegundos que se adelantaría al día. Sin corregirlo, el error crecería unos diez kilómetros diarios."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué pasaría si el GPS ignorara la relatividad?",
+    "correcta": "Sería inútil en poco tiempo",
+    "otras": [
+     "Nada que se notara",
+     "Solo fallaría en la montaña"
+    ],
+    "porque": "La luz recorre 300 metros en un microsegundo. 38 son más de once kilómetros."
+   },
+   "fuentes": [
+    {
+     "texto": "N. Ashby, «Relativity in the Global Positioning System», Living Reviews in Relativity, 2003",
+     "enlace": "https://doi.org/10.12942/lrr-2003-1"
+    }
+   ]
+  },
+  {
+   "id": "examinarse",
+   "tema": "ciencia",
+   "titulo": "Releer engaña",
+   "cartas": [
+    {
+     "texto": "Dos grupos estudian un texto. Uno lo vuelve a leer. El otro intenta recordarlo sin mirar."
+    },
+    {
+     "texto": "A los cinco minutos gana quien releyó. Una semana después se da la vuelta."
+    },
+    {
+     "dato": "56 % y 42 %",
+     "texto": "Lo que recordaba, a la semana, quien se había examinado y quien había releído."
+    },
+    {
+     "texto": "Por eso cada lección de Contragolpe acaba con una pregunta y vuelve a los pocos días."
+    }
+   ],
+   "pregunta": {
+    "texto": "Tienes un examen en una semana. ¿Qué ayuda más?",
+    "correcta": "Intentar recordarlo sin mirar",
+    "otras": [
+     "Leerlo otra vez",
+     "Subrayar más"
+    ],
+    "porque": "Cuesta más, y ese esfuerzo es lo que lo fija."
+   },
+   "fuentes": [
+    {
+     "texto": "Roediger y Karpicke, «Test-Enhanced Learning», Psychological Science, 2006",
+     "enlace": "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+    }
+   ]
+  },
+  {
+   "id": "rosetta",
+   "tema": "historia",
+   "titulo": "La piedra que habló por Egipto",
+   "cartas": [
+    {
+     "texto": "Durante más de mil años nadie supo leer los jeroglíficos."
+    },
+    {
+     "dato": "1799",
+     "texto": "Soldados franceses encuentran en Egipto una losa con el mismo decreto en tres escrituras: jeroglífica, demótica y griega."
+    },
+    {
+     "texto": "El griego sí se sabía leer. En 1822, Champollion usó esa pista, y lo que sabía de copto, para descifrar el resto."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Por qué fue tan útil la piedra?",
+    "correcta": "Porque repetía el mismo texto en una lengua conocida",
+    "otras": [
+     "Porque era la más antigua",
+     "Porque llevaba dibujos explicativos"
+    ],
+    "porque": "Para descifrar algo, ayuda tener una traducción al lado."
+   },
+   "fuentes": [
+    {
+     "texto": "British Museum, «The Rosetta Stone»",
+     "enlace": "https://www.britishmuseum.org/collection/egypt/explore-rosetta-stone"
+    }
+   ]
+  },
+  {
+   "id": "cleopatra",
+   "tema": "historia",
+   "titulo": "Cleopatra está más cerca de ti",
+   "cartas": [
+    {
+     "texto": "Pensamos en las pirámides y en Cleopatra como si fueran la misma época."
+    },
+    {
+     "dato": "2.500 años",
+     "texto": "Son, más o menos, los que separan la Gran Pirámide de Guiza del nacimiento de Cleopatra."
+    },
+    {
+     "texto": "De ella a la llegada a la Luna pasaron unos dos mil. Para Cleopatra, las pirámides ya eran antiguas."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué está más cerca en el tiempo de Cleopatra?",
+    "correcta": "La llegada a la Luna",
+    "otras": [
+     "La Gran Pirámide",
+     "Están igual de lejos"
+    ],
+    "porque": "El antiguo Egipto duró unos tres mil años. Es mucho tiempo con un solo nombre."
+   },
+   "fuentes": [
+    {
+     "texto": "Encyclopaedia Britannica, «Great Pyramid of Giza» y «Cleopatra»"
+    }
+   ]
+  },
+  {
+   "id": "semmelweis",
+   "tema": "historia",
+   "titulo": "El médico que pidió lavarse las manos",
+   "cartas": [
+    {
+     "texto": "Viena, 1847. En una sala de partos atendida por médicos morían muchas más madres que en otra atendida por comadronas."
+    },
+    {
+     "texto": "Ignaz Semmelweis vio la diferencia: los médicos llegaban de hacer autopsias. Les hizo lavarse con una solución de cloro."
+    },
+    {
+     "dato": "18 % a 2 %",
+     "texto": "La mortalidad de abril y la de junio de aquel año."
+    },
+    {
+     "texto": "Muchos colegas lo rechazaron. Aún faltaban años para que se aceptara que los microbios causan enfermedades."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Cuál fue la pista?",
+    "correcta": "Comparar dos salas parecidas con resultados distintos",
+    "otras": [
+     "Ver los microbios al microscopio",
+     "Un libro antiguo"
+    ],
+    "porque": "Tenía datos antes de tener la explicación."
+   },
+   "fuentes": [
+    {
+     "texto": "I. Semmelweis, «Die Ätiologie, der Begriff und die Prophylaxis des Kindbettfiebers», 1861"
+    }
+   ]
+  },
+  {
+   "id": "eratostenes",
+   "tema": "historia",
+   "titulo": "Medir la Tierra con un palo",
+   "cartas": [
+    {
+     "texto": "Hace unos 2.200 años, Eratóstenes supo que en Siena, al sur de Egipto, el Sol de un mediodía de verano llegaba al fondo de los pozos."
+    },
+    {
+     "dato": "7,2°",
+     "texto": "En Alejandría, a esa hora, un palo sí daba sombra. El ángulo era la cincuentava parte de un círculo."
+    },
+    {
+     "texto": "Si esa distancia era una cincuentava parte, bastaba multiplicarla por cincuenta. Le salió una cifra sorprendentemente buena."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué demostraba la diferencia de sombras?",
+    "correcta": "Que la superficie de la Tierra es curva",
+    "otras": [
+     "Que el Sol está cerca",
+     "Que Alejandría está más alta"
+    ],
+    "porque": "Con el Sol tan lejos, en una Tierra plana las dos sombras serían iguales."
+   },
+   "fuentes": [
+    {
+     "texto": "American Physical Society, «Eratosthenes Measures the Earth», 2006"
+    }
+   ]
+  },
+  {
+   "id": "petrov",
+   "tema": "historia",
+   "titulo": "El hombre que no pulsó",
+   "cartas": [
+    {
+     "texto": "26 de septiembre de 1983. El sistema soviético de alerta dice que Estados Unidos ha lanzado misiles. Primero uno; luego, cinco."
+    },
+    {
+     "texto": "El oficial de guardia, Stanislav Petrov, piensa que nadie empieza una guerra nuclear con cinco misiles. Informa de una falsa alarma."
+    },
+    {
+     "texto": "Acertó. Los satélites habían confundido el reflejo del Sol en las nubes con lanzamientos."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué hizo bien Petrov?",
+    "correcta": "Dudar de un dato que no encajaba",
+    "otras": [
+     "Seguir el manual al pie de la letra",
+     "Apagar el sistema"
+    ],
+    "porque": "Una alarma es información, no una orden."
+   },
+   "fuentes": [
+    {
+     "texto": "BBC, «Stanislav Petrov: The man who may have saved the world», 2013",
+     "enlace": "https://www.bbc.com/news/world-europe-24280831"
+    }
+   ]
+  },
+  {
+   "id": "alejandria",
+   "tema": "historia",
+   "titulo": "No ardió en una noche",
+   "cartas": [
+    {
+     "texto": "La Biblioteca de Alejandría no desapareció en un único gran incendio, aunque así se cuenta."
+    },
+    {
+     "texto": "El fuego de la guerra de Julio César, en el 48 a. C., pudo destruir libros. Pero siglos después aún había sabios trabajando allí."
+    },
+    {
+     "texto": "Los historiadores hablan de un declive lento: menos dinero, expulsión de eruditos y guerras. Se perdió, sobre todo, por abandono."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué acabó con la Biblioteca, según lo que se sabe?",
+    "correcta": "Un declive de siglos",
+    "otras": [
+     "Un incendio en una noche",
+     "Un terremoto"
+    ],
+    "porque": "Un final espectacular se recuerda mejor que uno lento."
+   },
+   "fuentes": [
+    {
+     "texto": "Encyclopaedia Britannica, «Library of Alexandria»",
+     "enlace": "https://www.britannica.com/topic/Library-of-Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "regla-72",
+   "tema": "dinero",
+   "titulo": "La regla del 72",
+   "cartas": [
+    {
+     "texto": "¿Cuánto tarda en doblarse un dinero que crece cada año? Divide 72 entre el porcentaje."
+    },
+    {
+     "dato": "12 años",
+     "texto": "Al 6 % anual, 72 entre 6. Al 3 %, 24 años."
+    },
+    {
+     "texto": "Vale también al revés: con una inflación del 3 %, en 24 años tu dinero compra la mitad."
+    }
+   ],
+   "pregunta": {
+    "texto": "Una deuda crece al 24 % anual y no pagas nada. ¿Cuándo se dobla?",
+    "correcta": "En unos 3 años",
+    "otras": [
+     "En unos 10 años",
+     "En 24 años"
+    ],
+    "porque": "72 entre 24 son 3. La regla es aproximada y falla más con porcentajes altos."
+   },
+   "fuentes": [
+    {
+     "texto": "Cálculo propio: años hasta doblar = ln 2 / ln(1 + interés)"
+    }
+   ]
+  },
+  {
+   "id": "inflacion",
+   "tema": "dinero",
+   "titulo": "El billete que encoge",
+   "cartas": [
+    {
+     "texto": "Guardas 100 € en un cajón diez años. Siguen siendo 100 €."
+    },
+    {
+     "dato": "74 €",
+     "texto": "Con una inflación del 3 % al año, compran lo que hoy comprarías con unos 74."
+    },
+    {
+     "texto": "No te ha desaparecido ningún billete. Han subido los precios."
+    }
+   ],
+   "pregunta": {
+    "texto": "Tu sueldo sube un 2 % y los precios un 3 %. ¿Qué pasa?",
+    "correcta": "Puedes comprar algo menos",
+    "otras": [
+     "Puedes comprar algo más",
+     "Te quedas igual"
+    ],
+    "porque": "Lo que cuenta es la diferencia entre las dos cifras."
+   },
+   "fuentes": [
+    {
+     "texto": "Banco Central Europeo, «¿Qué es la inflación?»",
+     "enlace": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.es.html"
+    }
+   ]
+  },
+  {
+   "id": "tin-tae",
+   "tema": "dinero",
+   "titulo": "Dos porcentajes, un préstamo",
+   "cartas": [
+    {
+     "texto": "Un anuncio dice 5 % TIN. En pequeño, 7,8 % TAE. ¿Cuál miras?"
+    },
+    {
+     "texto": "El TIN es solo el interés. La TAE añade comisiones y gastos, y tiene en cuenta cada cuánto pagas."
+    },
+    {
+     "texto": "Por eso, para comparar dos préstamos del mismo plazo, se mira la TAE."
+    }
+   ],
+   "pregunta": {
+    "texto": "El préstamo A tiene menos TIN y más TAE que el B. ¿Qué te dice eso?",
+    "correcta": "Que A lleva más gastos y puede salir más caro",
+    "otras": [
+     "Que A es más barato",
+     "Que el banco se ha equivocado"
+    ],
+    "porque": "Si las dos cifras están muy separadas, busca las comisiones."
+   },
+   "fuentes": [
+    {
+     "texto": "Banco de España, Portal del Cliente Bancario",
+     "enlace": "https://clientebancario.bde.es"
+    }
+   ]
+  },
+  {
+   "id": "pago-minimo",
+   "tema": "dinero",
+   "titulo": "La cuota pequeña sale cara",
+   "cartas": [
+    {
+     "texto": "Debes 1.000 € en una tarjeta al 20 % anual y pagas 25 € al mes. Parece cómodo."
+    },
+    {
+     "dato": "67 meses",
+     "texto": "Es lo que tardarías en terminar: más de cinco años y medio."
+    },
+    {
+     "texto": "Habrás pagado unos 660 € solo de intereses. Pagando 50 € al mes, son dos años y unos 220 €."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Por qué se alarga tanto con 25 €?",
+    "correcta": "Porque al principio dos tercios de la cuota son intereses",
+    "otras": [
+     "Porque el banco cobra dos veces",
+     "Porque el tipo sube cada mes"
+    ],
+    "porque": "El primer mes, de 25 €, unos 17 son intereses. Solo 8 bajan la deuda."
+   },
+   "fuentes": [
+    {
+     "texto": "Cálculo propio con interés mensual del 20 % / 12"
+    }
+   ]
+  },
+  {
+   "id": "comisiones",
+   "tema": "dinero",
+   "titulo": "Un 1 % que no se nota",
+   "cartas": [
+    {
+     "texto": "Dos inversiones iguales. Una cobra un 1 % más al año. Parece poco."
+    },
+    {
+     "dato": "25 % menos",
+     "texto": "10.000 € al 5 % durante 30 años son unos 43.200 €. Al 4 %, unos 32.400."
+    },
+    {
+     "texto": "La comisión se resta cada año y deja de generar rendimiento. Por eso pesa más cuanto más tiempo pasa. Es un ejemplo: ninguna rentabilidad está garantizada."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Cuándo pesa más una comisión anual?",
+    "correcta": "Cuantos más años pasan",
+    "otras": [
+     "Solo el primer año",
+     "Igual siempre"
+    ],
+    "porque": "El interés compuesto trabaja para ti, y también para la comisión."
+   },
+   "fuentes": [
+    {
+     "texto": "Cálculo propio: 10.000 × 1,05³⁰ y 10.000 × 1,04³⁰"
+    }
+   ]
+  },
+  {
+   "id": "noventa-y-nueve",
+   "tema": "dinero",
+   "titulo": "Por qué no cuesta 3 €",
+   "cartas": [
+    {
+     "texto": "Entre 2,99 € y 3,00 € hay un céntimo. Pero uno empieza por 2."
+    },
+    {
+     "texto": "Leemos de izquierda a derecha y la primera cifra fija la impresión. Los estudios han visto que 2,99 parece bastante más barato que 3,00."
+    },
+    {
+     "texto": "Entre 3,59 y 3,60, que también se llevan un céntimo, casi no pasa: la primera cifra no cambia."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Dónde se nota más el efecto?",
+    "correcta": "Entre 39,99 € y 40,00 €",
+    "otras": [
+     "Entre 41,50 € y 41,51 €",
+     "Entre 44,10 € y 44,20 €"
+    ],
+    "porque": "Un truco para defenderte: redondea hacia arriba antes de decidir."
+   },
+   "fuentes": [
+    {
+     "texto": "Thomas y Morwitz, «Penny Wise and Pound Foolish», Journal of Consumer Research, 2005",
+     "enlace": "https://doi.org/10.1086/429600"
+    }
+   ]
+  },
+  {
+   "id": "frase-larga",
+   "tema": "seguridad",
+   "titulo": "Larga gana a rara",
+   "cartas": [
+    {
+     "texto": "«P@ss1!» parece difícil. Pero quien ataca prueba millones de combinaciones y ya conoce esos trucos."
+    },
+    {
+     "texto": "Una clave de cuatro palabras elegidas al azar en una lista de 7.776 tiene más de 3.000 billones de combinaciones."
+    },
+    {
+     "dato": "17.000 veces",
+     "texto": "Las que tiene de más frente a ocho letras minúsculas al azar. Y se recuerda mejor."
+    },
+    {
+     "texto": "El azar es la clave: un refrán o la letra de una canción no valen."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Cuál resiste mejor?",
+    "correcta": "Cuatro palabras elegidas al azar",
+    "otras": [
+     "Tu apellido con un 3 en lugar de la e",
+     "Una palabra larga del diccionario"
+    ],
+    "porque": "Los cambios típicos de letras por números son lo primero que se prueba."
+   },
+   "fuentes": [
+    {
+     "texto": "EFF, «Dice-Generated Passphrases»",
+     "enlace": "https://www.eff.org/dice"
+    }
+   ]
+  },
+  {
+   "id": "leer-un-enlace",
+   "tema": "seguridad",
+   "titulo": "El truco está antes de la barra",
+   "cartas": [
+    {
+     "texto": "¿De quién es esta dirección? mibanco.com.acceso-seguro.net/entrar"
+    },
+    {
+     "texto": "Busca la primera barra después del dominio y lee hacia atrás: lo que manda es acceso-seguro.net. «mibanco.com» es solo decoración."
+    },
+    {
+     "texto": "Ante la duda, no pulses. Escribe tú la dirección o abre la app del banco."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Cuál pertenece a ejemplo.com?",
+    "correcta": "ayuda.ejemplo.com/login",
+    "otras": [
+     "ejemplo.com.ayuda.net",
+     "ejemplo-com.net/ejemplo.com"
+    ],
+    "porque": "El dueño es quien tiene el trozo justo antes de la primera barra."
+   },
+   "fuentes": [
+    {
+     "texto": "INCIBE, Ayuda en ciberseguridad",
+     "enlace": "https://www.incibe.es/ciudadania"
+    }
+   ]
+  },
+  {
+   "id": "candado",
+   "tema": "seguridad",
+   "titulo": "Lo que el candado no dice",
+   "cartas": [
+    {
+     "texto": "El candado, o https, indica que nadie por el camino puede leer lo que mandas a esa web."
+    },
+    {
+     "texto": "No dice quién está al otro lado. Una web falsa también puede tener su candado, y conseguirlo es gratis."
+    },
+    {
+     "texto": "Conexión privada y web de fiar son dos preguntas distintas."
+    }
+   ],
+   "pregunta": {
+    "texto": "Una web tiene candado. ¿Qué sabes seguro?",
+    "correcta": "Que la conexión va cifrada",
+    "otras": [
+     "Que la empresa es real",
+     "Que no tiene virus"
+    ],
+    "porque": "Puedes hablar en privado con un estafador."
+   },
+   "fuentes": [
+    {
+     "texto": "Let's Encrypt, «How It Works»",
+     "enlace": "https://letsencrypt.org/how-it-works/"
+    }
+   ]
+  },
+  {
+   "id": "reutilizar",
+   "tema": "seguridad",
+   "titulo": "Una llave para todas las puertas",
+   "cartas": [
+    {
+     "texto": "Una tienda pequeña sufre un robo de datos. Allí usabas la misma contraseña que en el correo."
+    },
+    {
+     "texto": "Los atacantes prueban esa pareja de correo y clave en cientos de servicios, de forma automática. No necesitan adivinar nada."
+    },
+    {
+     "texto": "Y con tu correo pueden pedir el cambio de clave de casi todo lo demás. Por eso el correo merece una contraseña única."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué cuenta conviene proteger primero?",
+    "correcta": "El correo",
+    "otras": [
+     "La de un foro",
+     "La del supermercado"
+    ],
+    "porque": "Desde el correo se recuperan las demás."
+   },
+   "fuentes": [
+    {
+     "texto": "OWASP, «Credential Stuffing»",
+     "enlace": "https://owasp.org/www-community/attacks/Credential_stuffing"
+    }
+   ]
+  },
+  {
+   "id": "segundo-factor",
+   "tema": "seguridad",
+   "titulo": "Un segundo candado",
+   "cartas": [
+    {
+     "texto": "Con el segundo factor, saber tu contraseña no basta: hace falta algo más que solo tienes tú."
+    },
+    {
+     "texto": "El código por SMS ayuda, pero alguien puede conseguir un duplicado de tu tarjeta SIM. Una app de códigos evita eso."
+    },
+    {
+     "texto": "Las llaves de acceso van más allá: solo funcionan en la web verdadera, así que una copia falsa no las puede usar."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué resiste mejor a una web falsa?",
+    "correcta": "Una llave de acceso",
+    "otras": [
+     "Un código por SMS",
+     "Una contraseña muy larga"
+    ],
+    "porque": "Un código se puede escribir en la web equivocada. La llave de acceso lo comprueba por ti."
+   },
+   "fuentes": [
+    {
+     "texto": "FIDO Alliance, «Passkeys»",
+     "enlace": "https://fidoalliance.org/passkeys/"
+    }
+   ]
+  },
+  {
+   "id": "metadatos",
+   "tema": "seguridad",
+   "titulo": "Tu foto sabe dónde vives",
+   "cartas": [
+    {
+     "texto": "Una foto del móvil puede guardar el lugar exacto, la hora y el modelo de cámara. No se ve, pero viaja con el archivo."
+    },
+    {
+     "texto": "Muchas redes lo borran al publicar. Si envías el archivo original por correo o en un documento, puede seguir ahí."
+    },
+    {
+     "texto": "En el iPhone, al compartir, toca «Opciones» y desactiva la ubicación."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Cuándo es más probable que viaje la ubicación?",
+    "correcta": "Al enviar la foto original como archivo",
+    "otras": [
+     "Al hacer una captura de pantalla",
+     "Al imprimirla"
+    ],
+    "porque": "Una captura es una imagen nueva: no hereda el lugar de la foto."
+   },
+   "fuentes": [
+    {
+     "texto": "Apple, «Gestionar los metadatos de ubicación en Fotos»",
+     "enlace": "https://support.apple.com/es-es/guide/personal-safety/ips0d7a5df82/web"
+    }
+   ]
+  },
+  {
+   "id": "salario",
+   "tema": "palabras",
+   "titulo": "¿Cobraban en sal?",
+   "cartas": [
+    {
+     "texto": "«Salario» viene del latín «salarium», y ahí dentro está la sal. Hasta aquí, todo bien."
+    },
+    {
+     "texto": "Se cuenta que a los soldados romanos les pagaban con sal. No hay textos antiguos que lo demuestren."
+    },
+    {
+     "texto": "La relación exacta entre la sal y la paga no está clara. Plinio la menciona, pero sin decir que se cobrara en sacos."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué es seguro?",
+    "correcta": "Que la palabra está emparentada con «sal»",
+    "otras": [
+     "Que los soldados cobraban en sal",
+     "Que la sal valía más que el oro"
+    ],
+    "porque": "Que el origen de una palabra sea real no hace cierta la historia que la acompaña."
+   },
+   "fuentes": [
+    {
+     "texto": "RAE, Diccionario de la lengua española, «salario»",
+     "enlace": "https://dle.rae.es/salario"
+    }
+   ]
+  },
+  {
+   "id": "ojala",
+   "tema": "palabras",
+   "titulo": "Un deseo que vino del árabe",
+   "cartas": [
+    {
+     "texto": "«Ojalá» lleva dentro a Dios, aunque la diga quien no cree."
+    },
+    {
+     "texto": "Viene del árabe hispánico «law šá lláh»: «si Dios quisiera»."
+    },
+    {
+     "texto": "Del árabe nos quedan también «almohada», «aceite», «azúcar» y «barrio». Muchas empiezan por «al», que era el artículo."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué significaba «ojalá» en origen?",
+    "correcta": "Si Dios quisiera",
+    "otras": [
+     "Que tengas suerte",
+     "Hasta mañana"
+    ],
+    "porque": "Ocho siglos de convivencia dejaron miles de palabras."
+   },
+   "fuentes": [
+    {
+     "texto": "RAE, Diccionario de la lengua española, «ojalá»",
+     "enlace": "https://dle.rae.es/ojalá"
+    }
+   ]
+  },
+  {
+   "id": "robot",
+   "tema": "palabras",
+   "titulo": "El robot nació en un teatro",
+   "cartas": [
+    {
+     "dato": "1920",
+     "texto": "El escritor checo Karel Čapek publica una obra sobre trabajadores artificiales que acaban rebelándose."
+    },
+    {
+     "texto": "Buscaba un nombre para ellos. Su hermano Josef le propuso «roboti», de «robota»: trabajo forzado."
+    },
+    {
+     "texto": "Desde el primer día, la palabra habla de alguien obligado a trabajar para otros."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿De qué idioma viene «robot»?",
+    "correcta": "Del checo",
+    "otras": [
+     "Del inglés",
+     "Del japonés"
+    ],
+    "porque": "La obra se titulaba «R. U. R.» y se estrenó en 1921."
+   },
+   "fuentes": [
+    {
+     "texto": "RAE, Diccionario de la lengua española, «robot»",
+     "enlace": "https://dle.rae.es/robot"
+    }
+   ]
+  },
+  {
+   "id": "algoritmo",
+   "tema": "palabras",
+   "titulo": "Un señor llamado Algoritmo",
+   "cartas": [
+    {
+     "texto": "Antes de decidir qué vídeo ves, la palabra «algoritmo» era una persona."
+    },
+    {
+     "texto": "Al-Juarismi fue un matemático de Bagdad del siglo IX. Al pasar su nombre al latín quedó en «Algorithmi»."
+    },
+    {
+     "texto": "Del título de otro de sus libros, «al-yabr», salió «álgebra»."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué es un algoritmo?",
+    "correcta": "Una serie de pasos para resolver algo",
+    "otras": [
+     "Un ordenador que piensa",
+     "Un tipo de red social"
+    ],
+    "porque": "Una receta de cocina también lo es."
+   },
+   "fuentes": [
+    {
+     "texto": "Encyclopaedia Britannica, «al-Khwārizmī»",
+     "enlace": "https://www.britannica.com/biography/al-Khwarizmi"
+    }
+   ]
+  },
+  {
+   "id": "musculo",
+   "tema": "palabras",
+   "titulo": "Tienes ratones en los brazos",
+   "cartas": [
+    {
+     "texto": "Dobla el brazo y mira el bíceps. Los romanos vieron algo que se movía bajo la piel."
+    },
+    {
+     "texto": "«Músculo» viene de «musculus», que en latín significa «ratoncito»."
+    },
+    {
+     "texto": "En griego pasaba lo mismo: «mys» era ratón y también músculo. De ahí sale «miocardio»."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué quiere decir «musculus»?",
+    "correcta": "Ratoncito",
+    "otras": [
+     "Cuerda",
+     "Fuerza"
+    ],
+    "porque": "A veces una palabra guarda una broma de hace dos mil años."
+   },
+   "fuentes": [
+    {
+     "texto": "RAE, Diccionario de la lengua española, «músculo»",
+     "enlace": "https://dle.rae.es/músculo"
+    }
+   ]
+  },
+  {
+   "id": "candidato",
+   "tema": "palabras",
+   "titulo": "Vestidos de blanco para pedir el voto",
+   "cartas": [
+    {
+     "texto": "En Roma, quien se presentaba a un cargo salía a la calle con una toga blanqueada."
+    },
+    {
+     "texto": "«Candidus» era blanco brillante. Quien la llevaba era un «candidatus»."
+    },
+    {
+     "texto": "De la misma raíz viene «cándido», que pasó de blanco a sincero, y de ahí a ingenuo."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué distinguía al candidato romano?",
+    "correcta": "Su toga blanca",
+    "otras": [
+     "Una corona de laurel",
+     "Un anillo de oro"
+    ],
+    "porque": "La imagen ya contaba en campaña."
+   },
+   "fuentes": [
+    {
+     "texto": "RAE, Diccionario de la lengua española, «candidato»",
+     "enlace": "https://dle.rae.es/candidato"
+    }
+   ]
+  },
+  {
+   "id": "mercator",
+   "tema": "mundo",
+   "titulo": "El mapa que te engañó en clase",
+   "cartas": [
+    {
+     "texto": "En muchos mapas, Groenlandia y África parecen del mismo tamaño."
+    },
+    {
+     "dato": "14 veces",
+     "texto": "Las que cabe Groenlandia en África."
+    },
+    {
+     "texto": "Es la proyección de Mercator, de 1569. Estira lo que está cerca de los polos para que los rumbos salgan rectos. Era ideal para navegar."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué conserva bien un mapa de Mercator?",
+    "correcta": "Los ángulos y los rumbos",
+    "otras": [
+     "El tamaño de los países",
+     "Las distancias"
+    ],
+    "porque": "Ningún mapa plano puede conservarlo todo. Cada uno elige qué deforma."
+   },
+   "fuentes": [
+    {
+     "texto": "USGS, «Map Projections»",
+     "enlace": "https://pubs.usgs.gov/gip/70047422/report.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hora-china",
+   "tema": "mundo",
+   "titulo": "Un país enorme, una sola hora",
+   "cartas": [
+    {
+     "texto": "China es tan ancha que le tocarían unos cinco husos horarios."
+    },
+    {
+     "dato": "1 hora",
+     "texto": "Oficialmente tiene una, la de Pekín, desde 1949. En el extremo oeste, en invierno, amanece cerca de las diez."
+    },
+    {
+     "texto": "El país con más husos es Francia: doce, gracias a sus territorios repartidos por el mundo."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Quién decide la hora de un lugar?",
+    "correcta": "Su gobierno",
+    "otras": [
+     "Su longitud, sin excepción",
+     "Una oficina mundial"
+    ],
+    "porque": "El huso es una referencia. La hora oficial es una decisión política."
+   },
+   "fuentes": [
+    {
+     "texto": "Encyclopaedia Britannica, «Standard time»",
+     "enlace": "https://www.britannica.com/science/standard-time"
+    }
+   ]
+  },
+  {
+   "id": "desierto",
+   "tema": "mundo",
+   "titulo": "El mayor desierto está helado",
+   "cartas": [
+    {
+     "texto": "Desierto no significa arena ni calor. Significa que cae muy poca agua."
+    },
+    {
+     "dato": "14 millones",
+     "texto": "Los kilómetros cuadrados de la Antártida. En su interior la nieve de todo un año equivale a unos 5 centímetros de agua."
+    },
+    {
+     "texto": "El Sáhara ronda los 9 millones: es el mayor desierto cálido."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué hace que un lugar sea un desierto?",
+    "correcta": "Que apenas llueva o nieve",
+    "otras": [
+     "Que tenga dunas",
+     "Que haga mucho calor"
+    ],
+    "porque": "Por eso un sitio cubierto de hielo puede serlo."
+   },
+   "fuentes": [
+    {
+     "texto": "British Antarctic Survey, «Antarctica factsheet»",
+     "enlace": "https://www.bas.ac.uk/about/antarctica/"
+    }
+   ]
+  },
+  {
+   "id": "diomedes",
+   "tema": "mundo",
+   "titulo": "Rusia y Estados Unidos, a la vista",
+   "cartas": [
+    {
+     "texto": "En el estrecho de Bering hay dos islas pequeñas: Diomedes Mayor, rusa, y Diomedes Menor, estadounidense."
+    },
+    {
+     "dato": "4 km",
+     "texto": "Menos de cuatro las separan. Entre ellas pasa la línea internacional de cambio de fecha."
+    },
+    {
+     "texto": "Desde una puedes mirar a la otra y ver, en el calendario, el día siguiente."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Qué pasa al cruzar esa línea hacia el oeste?",
+    "correcta": "Se avanza un día en el calendario",
+    "otras": [
+     "Se retrocede un año",
+     "Nada"
+    ],
+    "porque": "En algún sitio tiene que empezar el día. Se acordó que fuera en medio del Pacífico."
+   },
+   "fuentes": [
+    {
+     "texto": "NASA Earth Observatory, «Diomede Islands»",
+     "enlace": "https://earthobservatory.nasa.gov"
+    }
+   ]
+  },
+  {
+   "id": "mas-alta",
+   "tema": "mundo",
+   "titulo": "Tres montañas más altas del mundo",
+   "cartas": [
+    {
+     "texto": "El Everest gana si mides desde el nivel del mar: 8.849 metros."
+    },
+    {
+     "texto": "El Mauna Kea, en Hawái, gana si mides desde su base en el fondo del océano: unos 10.000."
+    },
+    {
+     "texto": "Y la cima más alejada del centro de la Tierra es el Chimborazo, en Ecuador. El planeta abulta un poco más por el ecuador."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Por qué hay tres respuestas?",
+    "correcta": "Porque depende de desde dónde midas",
+    "otras": [
+     "Porque nadie se pone de acuerdo",
+     "Porque las montañas crecen"
+    ],
+    "porque": "Antes de discutir un récord, pregunta cómo se mide."
+   },
+   "fuentes": [
+    {
+     "texto": "NOAA, «What is the highest point on Earth as measured from Earth's center?»",
+     "enlace": "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    }
+   ]
+  },
+  {
+   "id": "agua-dulce",
+   "tema": "mundo",
+   "titulo": "El planeta azul tiene sed",
+   "cartas": [
+    {
+     "texto": "Casi tres cuartas partes de la superficie son agua. Pero solo un 2,5 % del total es dulce."
+    },
+    {
+     "dato": "2 de cada 3",
+     "texto": "Más de dos tercios de esa agua dulce están en glaciares y capas de hielo."
+    },
+    {
+     "texto": "Casi todo el resto está bajo tierra. En ríos y lagos hay una parte muy pequeña."
+    }
+   ],
+   "pregunta": {
+    "texto": "¿Dónde está la mayor parte del agua dulce?",
+    "correcta": "En el hielo",
+    "otras": [
+     "En los ríos",
+     "En los lagos"
+    ],
+    "porque": "La que ves correr por un río es una fracción diminuta."
+   },
+   "fuentes": [
+    {
+     "texto": "USGS, «Where is Earth's Water?»",
+     "enlace": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water"
+    }
+   ]
+  }
+ ]
+}

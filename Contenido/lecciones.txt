@@ -1,0 +1,499 @@
+## redes | Cómo te enganchan | hook
+# scroll-infinito | ¿Quién inventó que nunca se acabe?
+- Antes, las webs tenían páginas. Al llegar abajo había que pulsar «Siguiente», y en ese hueco podías parar.
+= 2006 | Ese año, el diseñador Aza Raskin ideó el scroll infinito: el contenido se carga solo y el final desaparece.
+- Raskin ha contado después que se arrepiente. Sin un final, el cerebro no recibe ninguna señal de que ya basta.
+? ¿Qué quitó el scroll infinito?
+* El momento natural para parar
+x La publicidad entre publicaciones
+x La necesidad de tener una cuenta
+! El final de página era una pausa. Sin ella, parar depende solo de tu voluntad.
+@ BBC Panorama, «Social media apps are deliberately addictive to users», 2018 | https://www.bbc.com/news/technology-44640959
+# recompensa-variable | Tu móvil y una tragaperras
+- Si una palanca da siempre premio, la usas cuando lo necesitas. Si lo da a veces y sin avisar, cuesta mucho más soltarla.
+= 1957 | Ferster y Skinner lo describieron en un libro entero: la recompensa variable crea las conductas más persistentes.
+- Al deslizar para actualizar no sabes si saldrá algo bueno. Esa duda es la que te hace repetir.
+? ¿Qué recompensa engancha más?
+* La que llega a veces, sin saber cuándo
+x La que llega siempre
+x La que llega a una hora fija
+! La incertidumbre mantiene la conducta aunque la mayoría de las veces no haya premio.
+@ C. B. Ferster y B. F. Skinner, «Schedules of Reinforcement», 1957
+# una-pausa | Una pausa cambia lo que haces
+- Unos investigadores pusieron una pausa corta antes de abrir las redes: esperar un momento y poder echarse atrás.
+= 36 % | De cada cien intentos, en unos 36 la persona cerró la app al ver la pausa.
+= 57 % | Tras seis semanas, las 280 personas del estudio abrían esas apps un 57 % menos.
+- Lo que más ayudó no fue el mensaje. Fue tener delante un botón para no entrar.
+? ¿Qué parte de la pausa funcionó mejor?
+* Poder decir que no en ese momento
+x Leer un mensaje para reflexionar
+x El color de la pantalla
+! Muchas veces abrimos la app sin decidirlo. Preguntar basta para decidir.
+@ Grüning, Riedel y Lorenz-Spreen, PNAS, 2023 | https://doi.org/10.1073/pnas.2213114120
+# movil-a-la-vista | ¿Distrae un móvil apagado?
+- En 2017, un estudio pidió a varias personas que resolvieran pruebas con el móvil en la mesa, en el bolso o en otra sala.
+- Con el móvil en otra sala salieron algo mejor, aunque nadie lo tocara.
+- Ojo: otros equipos han repetido la prueba y no siempre sale. El efecto, si existe, es pequeño.
+? ¿Qué se puede afirmar hoy?
+* Que hay indicios, pero los resultados no siempre se repiten
+x Que está demostrado sin dudas
+x Que es mentira
+! Un solo estudio llamativo no cierra una pregunta. Que otros lo repitan, sí ayuda.
+@ Ward y otros, «Brain Drain», Journal of the Association for Consumer Research, 2017 | https://doi.org/10.1086/691462
+# notificacion | El aviso que no miras
+- Suena el móvil. No lo coges. ¿Has perdido algo?
+- En un experimento, quienes recibían avisos sin mirarlos cometían más fallos en una tarea de atención que quienes no recibían nada.
+- El aviso despierta una pregunta, «¿quién será?», y parte de tu atención se va a responderla.
+? ¿Cuándo distrae una notificación?
+* También cuando no la miras
+x Solo si la abres
+x Solo si es de alguien que conoces
+! Silenciarla antes cuesta menos que resistirte después.
+@ Stothart, Mitchum y Yehnert, Journal of Experimental Psychology, 2015 | https://doi.org/10.1037/xhp0000100
+# patrones-oscuros | «No, prefiero pagar más»
+- ¿Has visto botones que te hacen sentir mal por decir que no? Es un diseño pensado para que elijas lo que les conviene.
+= 2010 | Harry Brignull les puso nombre: patrones oscuros. Esconder la baja o preseleccionar casillas también lo son.
+- En la Unión Europea, el Reglamento de Servicios Digitales prohíbe a las plataformas diseñar para engañar o manipular a quien las usa.
+? ¿Cuál es un patrón oscuro?
+* Que darse de baja cueste mucho más que apuntarse
+x Un botón grande y claro
+x Pedir confirmación antes de borrar algo
+! Si entrar es un toque y salir son diez, no es un descuido.
+@ Reglamento (UE) 2022/2065, artículo 25 | https://eur-lex.europa.eu/eli/reg/2022/2065/oj
+
+## mente | Trampas de la mente | brain
+# anclaje | El primer número manda
+- Una ruleta trucada paraba en 10 o en 65. Después preguntaban qué porcentaje de países africanos estaba en la ONU.
+= 25 o 45 | Quienes vieron un 10 dijeron, de media, 25. Quienes vieron un 65, 45. La ruleta no tenía nada que ver.
+- Se llama anclaje. Por eso un precio tachado cambia lo que te parece barato.
+? Vas a negociar. ¿Qué hace la primera cifra?
+* Arrastra las siguientes hacia ella
+x Nada, si las dos partes son adultas
+x Solo influye si es exacta
+! Antes de escuchar una cifra, piensa la tuya.
+@ Tversky y Kahneman, Science, 1974 | https://doi.org/10.1126/science.185.4157.1124
+# supervivencia | Los aviones que no volvieron
+- Segunda Guerra Mundial. Los bombarderos vuelven con agujeros en las alas y el fuselaje. ¿Dónde pones el blindaje?
+- El matemático Abraham Wald hizo ver la trampa: solo estaban mirando los aviones que volvieron.
+- Los alcanzados en el motor no estaban en la muestra. Donde no había agujeros era donde más falta hacía blindar.
+? «Tres millonarios dejaron la universidad». ¿Qué falta?
+* Los que la dejaron y no se hicieron ricos
+x Más millonarios
+x Saber qué estudiaban
+! Se llama sesgo de supervivencia: solo se ve a quien llegó.
+@ A. Wald, «A Method of Estimating Plane Vulnerability Based on Damage of Survivors», 1943
+# monty-hall | Tres puertas y un coche
+- Detrás de una puerta hay un coche; detrás de las otras dos, cabras. Eliges la 1.
+- El presentador, que sabe dónde está el coche, abre la 3 y sale una cabra. ¿Cambias a la 2?
+= 2 de 3 | Cambiando ganas dos de cada tres veces. Tu primera elección acierta una de cada tres, y eso no cambia cuando abren otra puerta.
+? ¿Qué conviene hacer?
+* Cambiar de puerta
+x Quedarse con la primera
+x Da igual, es al 50 %
+! El presentador nunca abre la del coche. Al abrir otra te está dando información.
+@ S. Selvin, «A Problem in Probability», The American Statistician, 1975
+# coste-hundido | Ya que he pagado…
+- La película es mala, pero has pagado la entrada y te quedas. El dinero ya no vuelve: solo decides qué haces con la próxima hora.
+- En un experimento, quienes pagaron el abono de teatro completo fueron a más obras en los meses siguientes que quienes lo compraron con descuento.
+- El mismo teatro y las mismas obras. Solo cambiaba lo gastado.
+? ¿Qué debería contar al decidir si sigues?
+* Lo que ganas o pierdes desde ahora
+x Lo que ya has gastado
+x El tiempo que llevas
+! Lo gastado es igual en las dos opciones, así que no sirve para elegir.
+@ Arkes y Blumer, «The Psychology of Sunk Cost», 1985 | https://doi.org/10.1016/0749-5978(85)90049-4
+# verdad-ilusoria | Repetir no lo hace verdad
+- En 1977, unos investigadores leyeron frases ciertas y falsas a estudiantes, en tres sesiones separadas por dos semanas.
+- Las frases que se repetían les parecían más ciertas cada vez, también las falsas.
+- Lo familiar se procesa con menos esfuerzo, y esa facilidad se confunde con verdad. Un titular visto diez veces juega con ventaja.
+? ¿Por qué parece cierto un bulo repetido?
+* Porque nos resulta familiar
+x Porque alguien lo habrá comprobado
+x Porque los bulos usan palabras fáciles
+! «Me suena» y «es verdad» son cosas distintas.
+@ Hasher, Goldstein y Toppino, 1977 | https://doi.org/10.1016/S0022-5371(77)80012-1
+# disponibilidad | Lo que recuerdas no es lo que más pasa
+- En inglés, ¿hay más palabras que empiezan por K o que la llevan en tercer lugar?
+- La mayoría dice que empiezan por K. Son más las que la llevan en tercer lugar, pero cuesta más pensar en ellas.
+- Juzgamos lo frecuente por lo fácil que nos viene a la cabeza. Y las noticias traen a la cabeza lo raro.
+? Tras ver un accidente de avión en las noticias, volar parece…
+* Más peligroso de lo que es
+x Igual que antes
+x Más seguro
+! El recuerdo es reciente y vivo; la estadística no ha cambiado.
+@ Tversky y Kahneman, «Availability», 1973 | https://doi.org/10.1016/0010-0285(73)90033-9
+
+## ciencia | Ciencia de diario | atom
+# cielo-azul | ¿Por qué el cielo es azul?
+- La luz del Sol lleva todos los colores. Al entrar en el aire choca con moléculas mucho más pequeñas que su onda.
+= 4 veces | Esas moléculas dispersan la luz azul unas cuatro veces más que la roja.
+- El azul rebota por todas partes y te llega desde todo el cielo. Al atardecer la luz cruza más aire, pierde el azul y queda el rojo.
+? ¿Por qué es rojo el atardecer?
+* La luz cruza más aire y pierde el azul por el camino
+x El Sol se enfría por la tarde
+x El mar refleja otro color
+! Es el mismo efecto que hace azul el cielo a mediodía.
+@ NASA Space Place, «Why Is the Sky Blue?» | https://spaceplace.nasa.gov/blue-sky/en/
+# estaciones | En enero estamos más cerca del Sol
+- Mucha gente cree que en verano la Tierra está más cerca del Sol. A principios de enero es cuando más cerca está.
+= 23,4° | Es lo que está inclinado el eje de la Tierra. De ahí salen las estaciones.
+- Medio año, el norte mira hacia el Sol: luz más directa y días más largos. El otro medio, le toca al sur.
+? ¿Por qué hace calor en verano?
+* Porque la luz llega más directa y el día dura más
+x Porque la Tierra está más cerca del Sol
+x Porque el Sol brilla más
+! Si fuera por la distancia, sería verano a la vez en todo el planeta.
+@ NASA Space Place, «What Causes the Seasons?» | https://spaceplace.nasa.gov/seasons/en/
+# hielo-flota | El hielo hace algo raro
+- Casi todo se encoge al enfriarse y congelarse. El agua, al congelarse, se expande.
+= 9 % | Más o menos lo que crece. Por eso revienta una botella en el congelador y por eso el hielo flota.
+- Si se hundiera, los lagos se congelarían desde el fondo. Al flotar, el hielo protege del frío al agua de abajo.
+? ¿Qué parte de un iceberg queda bajo el agua?
+* Casi un 90 %
+x La mitad
+x Un 10 %
+! El hielo es solo un poco menos denso que el agua de mar, así que asoma poco.
+@ USGS, «Water Density» | https://www.usgs.gov/special-topics/water-science-school/science/water-density
+# sol-pasado | El Sol que ves ya pasó
+- La luz es rápida, pero no instantánea: recorre unos 300.000 kilómetros por segundo.
+= 8 min | Es lo que tarda en llegar desde el Sol. Lo ves como era hace ocho minutos y pico.
+- Con las estrellas pasa lo mismo, pero en años. Mirar lejos es mirar atrás.
+? Si el Sol se apagara ahora, ¿cuándo lo notarías?
+* Dentro de unos ocho minutos
+x Al instante
+x Mañana
+! La última luz que salió seguiría de camino.
+@ NASA, «Sun: Facts» | https://science.nasa.gov/sun/facts/
+# gps-relatividad | Einstein va en tu móvil
+- El GPS calcula dónde estás midiendo cuánto tarda la señal de varios satélites. Necesita relojes casi perfectos.
+- Pero arriba el tiempo va distinto. Por la velocidad, el reloj del satélite se atrasa. Por la menor gravedad, se adelanta más.
+= 38 µs | Son los microsegundos que se adelantaría al día. Sin corregirlo, el error crecería unos diez kilómetros diarios.
+? ¿Qué pasaría si el GPS ignorara la relatividad?
+* Sería inútil en poco tiempo
+x Nada que se notara
+x Solo fallaría en la montaña
+! La luz recorre 300 metros en un microsegundo. 38 son más de once kilómetros.
+@ N. Ashby, «Relativity in the Global Positioning System», Living Reviews in Relativity, 2003 | https://doi.org/10.12942/lrr-2003-1
+# examinarse | Releer engaña
+- Dos grupos estudian un texto. Uno lo vuelve a leer. El otro intenta recordarlo sin mirar.
+- A los cinco minutos gana quien releyó. Una semana después se da la vuelta.
+= 56 % y 42 % | Lo que recordaba, a la semana, quien se había examinado y quien había releído.
+- Por eso cada lección de Contragolpe acaba con una pregunta y vuelve a los pocos días.
+? Tienes un examen en una semana. ¿Qué ayuda más?
+* Intentar recordarlo sin mirar
+x Leerlo otra vez
+x Subrayar más
+! Cuesta más, y ese esfuerzo es lo que lo fija.
+@ Roediger y Karpicke, «Test-Enhanced Learning», Psychological Science, 2006 | https://doi.org/10.1111/j.1467-9280.2006.01693.x
+
+## historia | Historia | building.columns
+# rosetta | La piedra que habló por Egipto
+- Durante más de mil años nadie supo leer los jeroglíficos.
+= 1799 | Soldados franceses encuentran en Egipto una losa con el mismo decreto en tres escrituras: jeroglífica, demótica y griega.
+- El griego sí se sabía leer. En 1822, Champollion usó esa pista, y lo que sabía de copto, para descifrar el resto.
+? ¿Por qué fue tan útil la piedra?
+* Porque repetía el mismo texto en una lengua conocida
+x Porque era la más antigua
+x Porque llevaba dibujos explicativos
+! Para descifrar algo, ayuda tener una traducción al lado.
+@ British Museum, «The Rosetta Stone» | https://www.britishmuseum.org/collection/egypt/explore-rosetta-stone
+# cleopatra | Cleopatra está más cerca de ti
+- Pensamos en las pirámides y en Cleopatra como si fueran la misma época.
+= 2.500 años | Son, más o menos, los que separan la Gran Pirámide de Guiza del nacimiento de Cleopatra.
+- De ella a la llegada a la Luna pasaron unos dos mil. Para Cleopatra, las pirámides ya eran antiguas.
+? ¿Qué está más cerca en el tiempo de Cleopatra?
+* La llegada a la Luna
+x La Gran Pirámide
+x Están igual de lejos
+! El antiguo Egipto duró unos tres mil años. Es mucho tiempo con un solo nombre.
+@ Encyclopaedia Britannica, «Great Pyramid of Giza» y «Cleopatra»
+# semmelweis | El médico que pidió lavarse las manos
+- Viena, 1847. En una sala de partos atendida por médicos morían muchas más madres que en otra atendida por comadronas.
+- Ignaz Semmelweis vio la diferencia: los médicos llegaban de hacer autopsias. Les hizo lavarse con una solución de cloro.
+= 18 % a 2 % | La mortalidad de abril y la de junio de aquel año.
+- Muchos colegas lo rechazaron. Aún faltaban años para que se aceptara que los microbios causan enfermedades.
+? ¿Cuál fue la pista?
+* Comparar dos salas parecidas con resultados distintos
+x Ver los microbios al microscopio
+x Un libro antiguo
+! Tenía datos antes de tener la explicación.
+@ I. Semmelweis, «Die Ätiologie, der Begriff und die Prophylaxis des Kindbettfiebers», 1861
+# eratostenes | Medir la Tierra con un palo
+- Hace unos 2.200 años, Eratóstenes supo que en Siena, al sur de Egipto, el Sol de un mediodía de verano llegaba al fondo de los pozos.
+= 7,2° | En Alejandría, a esa hora, un palo sí daba sombra. El ángulo era la cincuentava parte de un círculo.
+- Si esa distancia era una cincuentava parte, bastaba multiplicarla por cincuenta. Le salió una cifra sorprendentemente buena.
+? ¿Qué demostraba la diferencia de sombras?
+* Que la superficie de la Tierra es curva
+x Que el Sol está cerca
+x Que Alejandría está más alta
+! Con el Sol tan lejos, en una Tierra plana las dos sombras serían iguales.
+@ American Physical Society, «Eratosthenes Measures the Earth», 2006
+# petrov | El hombre que no pulsó
+- 26 de septiembre de 1983. El sistema soviético de alerta dice que Estados Unidos ha lanzado misiles. Primero uno; luego, cinco.
+- El oficial de guardia, Stanislav Petrov, piensa que nadie empieza una guerra nuclear con cinco misiles. Informa de una falsa alarma.
+- Acertó. Los satélites habían confundido el reflejo del Sol en las nubes con lanzamientos.
+? ¿Qué hizo bien Petrov?
+* Dudar de un dato que no encajaba
+x Seguir el manual al pie de la letra
+x Apagar el sistema
+! Una alarma es información, no una orden.
+@ BBC, «Stanislav Petrov: The man who may have saved the world», 2013 | https://www.bbc.com/news/world-europe-24280831
+# alejandria | No ardió en una noche
+- La Biblioteca de Alejandría no desapareció en un único gran incendio, aunque así se cuenta.
+- El fuego de la guerra de Julio César, en el 48 a. C., pudo destruir libros. Pero siglos después aún había sabios trabajando allí.
+- Los historiadores hablan de un declive lento: menos dinero, expulsión de eruditos y guerras. Se perdió, sobre todo, por abandono.
+? ¿Qué acabó con la Biblioteca, según lo que se sabe?
+* Un declive de siglos
+x Un incendio en una noche
+x Un terremoto
+! Un final espectacular se recuerda mejor que uno lento.
+@ Encyclopaedia Britannica, «Library of Alexandria» | https://www.britannica.com/topic/Library-of-Alexandria
+
+## dinero | Dinero | eurosign
+# regla-72 | La regla del 72
+- ¿Cuánto tarda en doblarse un dinero que crece cada año? Divide 72 entre el porcentaje.
+= 12 años | Al 6 % anual, 72 entre 6. Al 3 %, 24 años.
+- Vale también al revés: con una inflación del 3 %, en 24 años tu dinero compra la mitad.
+? Una deuda crece al 24 % anual y no pagas nada. ¿Cuándo se dobla?
+* En unos 3 años
+x En unos 10 años
+x En 24 años
+! 72 entre 24 son 3. La regla es aproximada y falla más con porcentajes altos.
+@ Cálculo propio: años hasta doblar = ln 2 / ln(1 + interés)
+# inflacion | El billete que encoge
+- Guardas 100 € en un cajón diez años. Siguen siendo 100 €.
+= 74 € | Con una inflación del 3 % al año, compran lo que hoy comprarías con unos 74.
+- No te ha desaparecido ningún billete. Han subido los precios.
+? Tu sueldo sube un 2 % y los precios un 3 %. ¿Qué pasa?
+* Puedes comprar algo menos
+x Puedes comprar algo más
+x Te quedas igual
+! Lo que cuenta es la diferencia entre las dos cifras.
+@ Banco Central Europeo, «¿Qué es la inflación?» | https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.es.html
+# tin-tae | Dos porcentajes, un préstamo
+- Un anuncio dice 5 % TIN. En pequeño, 7,8 % TAE. ¿Cuál miras?
+- El TIN es solo el interés. La TAE añade comisiones y gastos, y tiene en cuenta cada cuánto pagas.
+- Por eso, para comparar dos préstamos del mismo plazo, se mira la TAE.
+? El préstamo A tiene menos TIN y más TAE que el B. ¿Qué te dice eso?
+* Que A lleva más gastos y puede salir más caro
+x Que A es más barato
+x Que el banco se ha equivocado
+! Si las dos cifras están muy separadas, busca las comisiones.
+@ Banco de España, Portal del Cliente Bancario | https://clientebancario.bde.es
+# pago-minimo | La cuota pequeña sale cara
+- Debes 1.000 € en una tarjeta al 20 % anual y pagas 25 € al mes. Parece cómodo.
+= 67 meses | Es lo que tardarías en terminar: más de cinco años y medio.
+- Habrás pagado unos 660 € solo de intereses. Pagando 50 € al mes, son dos años y unos 220 €.
+? ¿Por qué se alarga tanto con 25 €?
+* Porque al principio dos tercios de la cuota son intereses
+x Porque el banco cobra dos veces
+x Porque el tipo sube cada mes
+! El primer mes, de 25 €, unos 17 son intereses. Solo 8 bajan la deuda.
+@ Cálculo propio con interés mensual del 20 % / 12
+# comisiones | Un 1 % que no se nota
+- Dos inversiones iguales. Una cobra un 1 % más al año. Parece poco.
+= 25 % menos | 10.000 € al 5 % durante 30 años son unos 43.200 €. Al 4 %, unos 32.400.
+- La comisión se resta cada año y deja de generar rendimiento. Por eso pesa más cuanto más tiempo pasa. Es un ejemplo: ninguna rentabilidad está garantizada.
+? ¿Cuándo pesa más una comisión anual?
+* Cuantos más años pasan
+x Solo el primer año
+x Igual siempre
+! El interés compuesto trabaja para ti, y también para la comisión.
+@ Cálculo propio: 10.000 × 1,05³⁰ y 10.000 × 1,04³⁰
+# noventa-y-nueve | Por qué no cuesta 3 €
+- Entre 2,99 € y 3,00 € hay un céntimo. Pero uno empieza por 2.
+- Leemos de izquierda a derecha y la primera cifra fija la impresión. Los estudios han visto que 2,99 parece bastante más barato que 3,00.
+- Entre 3,59 y 3,60, que también se llevan un céntimo, casi no pasa: la primera cifra no cambia.
+? ¿Dónde se nota más el efecto?
+* Entre 39,99 € y 40,00 €
+x Entre 41,50 € y 41,51 €
+x Entre 44,10 € y 44,20 €
+! Un truco para defenderte: redondea hacia arriba antes de decidir.
+@ Thomas y Morwitz, «Penny Wise and Pound Foolish», Journal of Consumer Research, 2005 | https://doi.org/10.1086/429600
+
+## seguridad | Seguridad digital | lock
+# frase-larga | Larga gana a rara
+- «P@ss1!» parece difícil. Pero quien ataca prueba millones de combinaciones y ya conoce esos trucos.
+- Una clave de cuatro palabras elegidas al azar en una lista de 7.776 tiene más de 3.000 billones de combinaciones.
+= 17.000 veces | Las que tiene de más frente a ocho letras minúsculas al azar. Y se recuerda mejor.
+- El azar es la clave: un refrán o la letra de una canción no valen.
+? ¿Cuál resiste mejor?
+* Cuatro palabras elegidas al azar
+x Tu apellido con un 3 en lugar de la e
+x Una palabra larga del diccionario
+! Los cambios típicos de letras por números son lo primero que se prueba.
+@ EFF, «Dice-Generated Passphrases» | https://www.eff.org/dice
+# leer-un-enlace | El truco está antes de la barra
+- ¿De quién es esta dirección? mibanco.com.acceso-seguro.net/entrar
+- Busca la primera barra después del dominio y lee hacia atrás: lo que manda es acceso-seguro.net. «mibanco.com» es solo decoración.
+- Ante la duda, no pulses. Escribe tú la dirección o abre la app del banco.
+? ¿Cuál pertenece a ejemplo.com?
+* ayuda.ejemplo.com/login
+x ejemplo.com.ayuda.net
+x ejemplo-com.net/ejemplo.com
+! El dueño es quien tiene el trozo justo antes de la primera barra.
+@ INCIBE, Ayuda en ciberseguridad | https://www.incibe.es/ciudadania
+# candado | Lo que el candado no dice
+- El candado, o https, indica que nadie por el camino puede leer lo que mandas a esa web.
+- No dice quién está al otro lado. Una web falsa también puede tener su candado, y conseguirlo es gratis.
+- Conexión privada y web de fiar son dos preguntas distintas.
+? Una web tiene candado. ¿Qué sabes seguro?
+* Que la conexión va cifrada
+x Que la empresa es real
+x Que no tiene virus
+! Puedes hablar en privado con un estafador.
+@ Let's Encrypt, «How It Works» | https://letsencrypt.org/how-it-works/
+# reutilizar | Una llave para todas las puertas
+- Una tienda pequeña sufre un robo de datos. Allí usabas la misma contraseña que en el correo.
+- Los atacantes prueban esa pareja de correo y clave en cientos de servicios, de forma automática. No necesitan adivinar nada.
+- Y con tu correo pueden pedir el cambio de clave de casi todo lo demás. Por eso el correo merece una contraseña única.
+? ¿Qué cuenta conviene proteger primero?
+* El correo
+x La de un foro
+x La del supermercado
+! Desde el correo se recuperan las demás.
+@ OWASP, «Credential Stuffing» | https://owasp.org/www-community/attacks/Credential_stuffing
+# segundo-factor | Un segundo candado
+- Con el segundo factor, saber tu contraseña no basta: hace falta algo más que solo tienes tú.
+- El código por SMS ayuda, pero alguien puede conseguir un duplicado de tu tarjeta SIM. Una app de códigos evita eso.
+- Las llaves de acceso van más allá: solo funcionan en la web verdadera, así que una copia falsa no las puede usar.
+? ¿Qué resiste mejor a una web falsa?
+* Una llave de acceso
+x Un código por SMS
+x Una contraseña muy larga
+! Un código se puede escribir en la web equivocada. La llave de acceso lo comprueba por ti.
+@ FIDO Alliance, «Passkeys» | https://fidoalliance.org/passkeys/
+# metadatos | Tu foto sabe dónde vives
+- Una foto del móvil puede guardar el lugar exacto, la hora y el modelo de cámara. No se ve, pero viaja con el archivo.
+- Muchas redes lo borran al publicar. Si envías el archivo original por correo o en un documento, puede seguir ahí.
+- En el iPhone, al compartir, toca «Opciones» y desactiva la ubicación.
+? ¿Cuándo es más probable que viaje la ubicación?
+* Al enviar la foto original como archivo
+x Al hacer una captura de pantalla
+x Al imprimirla
+! Una captura es una imagen nueva: no hereda el lugar de la foto.
+@ Apple, «Gestionar los metadatos de ubicación en Fotos» | https://support.apple.com/es-es/guide/personal-safety/ips0d7a5df82/web
+
+## palabras | Palabras | textformat
+# salario | ¿Cobraban en sal?
+- «Salario» viene del latín «salarium», y ahí dentro está la sal. Hasta aquí, todo bien.
+- Se cuenta que a los soldados romanos les pagaban con sal. No hay textos antiguos que lo demuestren.
+- La relación exacta entre la sal y la paga no está clara. Plinio la menciona, pero sin decir que se cobrara en sacos.
+? ¿Qué es seguro?
+* Que la palabra está emparentada con «sal»
+x Que los soldados cobraban en sal
+x Que la sal valía más que el oro
+! Que el origen de una palabra sea real no hace cierta la historia que la acompaña.
+@ RAE, Diccionario de la lengua española, «salario» | https://dle.rae.es/salario
+# ojala | Un deseo que vino del árabe
+- «Ojalá» lleva dentro a Dios, aunque la diga quien no cree.
+- Viene del árabe hispánico «law šá lláh»: «si Dios quisiera».
+- Del árabe nos quedan también «almohada», «aceite», «azúcar» y «barrio». Muchas empiezan por «al», que era el artículo.
+? ¿Qué significaba «ojalá» en origen?
+* Si Dios quisiera
+x Que tengas suerte
+x Hasta mañana
+! Ocho siglos de convivencia dejaron miles de palabras.
+@ RAE, Diccionario de la lengua española, «ojalá» | https://dle.rae.es/ojalá
+# robot | El robot nació en un teatro
+= 1920 | El escritor checo Karel Čapek publica una obra sobre trabajadores artificiales que acaban rebelándose.
+- Buscaba un nombre para ellos. Su hermano Josef le propuso «roboti», de «robota»: trabajo forzado.
+- Desde el primer día, la palabra habla de alguien obligado a trabajar para otros.
+? ¿De qué idioma viene «robot»?
+* Del checo
+x Del inglés
+x Del japonés
+! La obra se titulaba «R. U. R.» y se estrenó en 1921.
+@ RAE, Diccionario de la lengua española, «robot» | https://dle.rae.es/robot
+# algoritmo | Un señor llamado Algoritmo
+- Antes de decidir qué vídeo ves, la palabra «algoritmo» era una persona.
+- Al-Juarismi fue un matemático de Bagdad del siglo IX. Al pasar su nombre al latín quedó en «Algorithmi».
+- Del título de otro de sus libros, «al-yabr», salió «álgebra».
+? ¿Qué es un algoritmo?
+* Una serie de pasos para resolver algo
+x Un ordenador que piensa
+x Un tipo de red social
+! Una receta de cocina también lo es.
+@ Encyclopaedia Britannica, «al-Khwārizmī» | https://www.britannica.com/biography/al-Khwarizmi
+# musculo | Tienes ratones en los brazos
+- Dobla el brazo y mira el bíceps. Los romanos vieron algo que se movía bajo la piel.
+- «Músculo» viene de «musculus», que en latín significa «ratoncito».
+- En griego pasaba lo mismo: «mys» era ratón y también músculo. De ahí sale «miocardio».
+? ¿Qué quiere decir «musculus»?
+* Ratoncito
+x Cuerda
+x Fuerza
+! A veces una palabra guarda una broma de hace dos mil años.
+@ RAE, Diccionario de la lengua española, «músculo» | https://dle.rae.es/músculo
+# candidato | Vestidos de blanco para pedir el voto
+- En Roma, quien se presentaba a un cargo salía a la calle con una toga blanqueada.
+- «Candidus» era blanco brillante. Quien la llevaba era un «candidatus».
+- De la misma raíz viene «cándido», que pasó de blanco a sincero, y de ahí a ingenuo.
+? ¿Qué distinguía al candidato romano?
+* Su toga blanca
+x Una corona de laurel
+x Un anillo de oro
+! La imagen ya contaba en campaña.
+@ RAE, Diccionario de la lengua española, «candidato» | https://dle.rae.es/candidato
+
+## mundo | El mundo | globe.europe.africa
+# mercator | El mapa que te engañó en clase
+- En muchos mapas, Groenlandia y África parecen del mismo tamaño.
+= 14 veces | Las que cabe Groenlandia en África.
+- Es la proyección de Mercator, de 1569. Estira lo que está cerca de los polos para que los rumbos salgan rectos. Era ideal para navegar.
+? ¿Qué conserva bien un mapa de Mercator?
+* Los ángulos y los rumbos
+x El tamaño de los países
+x Las distancias
+! Ningún mapa plano puede conservarlo todo. Cada uno elige qué deforma.
+@ USGS, «Map Projections» | https://pubs.usgs.gov/gip/70047422/report.pdf
+# hora-china | Un país enorme, una sola hora
+- China es tan ancha que le tocarían unos cinco husos horarios.
+= 1 hora | Oficialmente tiene una, la de Pekín, desde 1949. En el extremo oeste, en invierno, amanece cerca de las diez.
+- El país con más husos es Francia: doce, gracias a sus territorios repartidos por el mundo.
+? ¿Quién decide la hora de un lugar?
+* Su gobierno
+x Su longitud, sin excepción
+x Una oficina mundial
+! El huso es una referencia. La hora oficial es una decisión política.
+@ Encyclopaedia Britannica, «Standard time» | https://www.britannica.com/science/standard-time
+# desierto | El mayor desierto está helado
+- Desierto no significa arena ni calor. Significa que cae muy poca agua.
+= 14 millones | Los kilómetros cuadrados de la Antártida. En su interior la nieve de todo un año equivale a unos 5 centímetros de agua.
+- El Sáhara ronda los 9 millones: es el mayor desierto cálido.
+? ¿Qué hace que un lugar sea un desierto?
+* Que apenas llueva o nieve
+x Que tenga dunas
+x Que haga mucho calor
+! Por eso un sitio cubierto de hielo puede serlo.
+@ British Antarctic Survey, «Antarctica factsheet» | https://www.bas.ac.uk/about/antarctica/
+# diomedes | Rusia y Estados Unidos, a la vista
+- En el estrecho de Bering hay dos islas pequeñas: Diomedes Mayor, rusa, y Diomedes Menor, estadounidense.
+= 4 km | Menos de cuatro las separan. Entre ellas pasa la línea internacional de cambio de fecha.
+- Desde una puedes mirar a la otra y ver, en el calendario, el día siguiente.
+? ¿Qué pasa al cruzar esa línea hacia el oeste?
+* Se avanza un día en el calendario
+x Se retrocede un año
+x Nada
+! En algún sitio tiene que empezar el día. Se acordó que fuera en medio del Pacífico.
+@ NASA Earth Observatory, «Diomede Islands» | https://earthobservatory.nasa.gov
+# mas-alta | Tres montañas más altas del mundo
+- El Everest gana si mides desde el nivel del mar: 8.849 metros.
+- El Mauna Kea, en Hawái, gana si mides desde su base en el fondo del océano: unos 10.000.
+- Y la cima más alejada del centro de la Tierra es el Chimborazo, en Ecuador. El planeta abulta un poco más por el ecuador.
+? ¿Por qué hay tres respuestas?
+* Porque depende de desde dónde midas
+x Porque nadie se pone de acuerdo
+x Porque las montañas crecen
+! Antes de discutir un récord, pregunta cómo se mide.
+@ NOAA, «What is the highest point on Earth as measured from Earth's center?» | https://oceanservice.noaa.gov/facts/highestpoint.html
+# agua-dulce | El planeta azul tiene sed
+- Casi tres cuartas partes de la superficie son agua. Pero solo un 2,5 % del total es dulce.
+= 2 de cada 3 | Más de dos tercios de esa agua dulce están en glaciares y capas de hielo.
+- Casi todo el resto está bajo tierra. En ríos y lagos hay una parte muy pequeña.
+? ¿Dónde está la mayor parte del agua dulce?
+* En el hielo
+x En los ríos
+x En los lagos
+! La que ves correr por un río es una fracción diminuta.
+@ USGS, «Where is Earth's Water?» | https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water
