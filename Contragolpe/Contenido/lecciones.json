@@ -153,7 +153,7 @@
      "texto": "Con el móvil en otra sala salieron algo mejor, aunque nadie lo tocara."
     },
     {
-     "texto": "Ojo: otros equipos han repetido la prueba y no siempre sale. El efecto, si existe, es pequeño."
+     "texto": "Ojo: en 2022 otro equipo repitió el experimento con las mismas pruebas y no encontró diferencia."
     }
    ],
    "pregunta": {
@@ -593,8 +593,8 @@
      "texto": "A los cinco minutos gana quien releyó. Una semana después se da la vuelta."
     },
     {
-     "dato": "56 % y 42 %",
-     "texto": "Lo que recordaba, a la semana, quien se había examinado y quien había releído."
+     "dato": "61 % y 40 %",
+     "texto": "Lo que recordaba, a la semana, quien se había examinado tres veces y quien solo había releído."
     },
     {
      "texto": "Por eso cada lección de Contragolpe acaba con una pregunta y vuelve a los pocos días."
@@ -691,8 +691,8 @@
      "texto": "Ignaz Semmelweis vio la diferencia: los médicos llegaban de hacer autopsias. Les hizo lavarse con una solución de cloro."
     },
     {
-     "dato": "18 % a 2 %",
-     "texto": "La mortalidad de abril y la de junio de aquel año."
+     "dato": "11 % a 1 %",
+     "texto": "La mortalidad de aquella sala en 1846, antes de lavarse, y en 1848, después."
     },
     {
      "texto": "Muchos colegas lo rechazaron. Aún faltaban años para que se aceptara que los microbios causan enfermedades."

@@ -33,7 +33,7 @@ x El color de la pantalla
 # movil-a-la-vista | ¿Distrae un móvil apagado?
 - En 2017, un estudio pidió a varias personas que resolvieran pruebas con el móvil en la mesa, en el bolso o en otra sala.
 - Con el móvil en otra sala salieron algo mejor, aunque nadie lo tocara.
-- Ojo: otros equipos han repetido la prueba y no siempre sale. El efecto, si existe, es pequeño.
+- Ojo: en 2022 otro equipo repitió el experimento con las mismas pruebas y no encontró diferencia.
 ? ¿Qué se puede afirmar hoy?
 * Que hay indicios, pero los resultados no siempre se repiten
 x Que está demostrado sin dudas
@@ -177,7 +177,7 @@ x Solo fallaría en la montaña
 # examinarse | Releer engaña
 - Dos grupos estudian un texto. Uno lo vuelve a leer. El otro intenta recordarlo sin mirar.
 - A los cinco minutos gana quien releyó. Una semana después se da la vuelta.
-= 56 % y 42 % | Lo que recordaba, a la semana, quien se había examinado y quien había releído.
+= 61 % y 40 % | Lo que recordaba, a la semana, quien se había examinado tres veces y quien solo había releído.
 - Por eso cada lección de Contragolpe acaba con una pregunta y vuelve a los pocos días.
 ? Tienes un examen en una semana. ¿Qué ayuda más?
 * Intentar recordarlo sin mirar
@@ -210,7 +210,7 @@ x Están igual de lejos
 # semmelweis | El médico que pidió lavarse las manos
 - Viena, 1847. En una sala de partos atendida por médicos morían muchas más madres que en otra atendida por comadronas.
 - Ignaz Semmelweis vio la diferencia: los médicos llegaban de hacer autopsias. Les hizo lavarse con una solución de cloro.
-= 18 % a 2 % | La mortalidad de abril y la de junio de aquel año.
+= 11 % a 1 % | La mortalidad de aquella sala en 1846, antes de lavarse, y en 1848, después.
 - Muchos colegas lo rechazaron. Aún faltaban años para que se aceptara que los microbios causan enfermedades.
 ? ¿Cuál fue la pista?
 * Comparar dos salas parecidas con resultados distintos
