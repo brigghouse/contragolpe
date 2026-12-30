@@ -14,9 +14,9 @@ x La necesidad de tener una cuenta
 = 1957 | Ferster y Skinner lo describieron en un libro entero: la recompensa variable crea las conductas más persistentes.
 - Al deslizar para actualizar no sabes si saldrá algo bueno. Esa duda es la que te hace repetir.
 ? ¿Qué recompensa engancha más?
-* La que llega a veces, sin saber cuándo
+* La que llega a veces
 x La que llega siempre
-x La que llega a una hora fija
+x La que llega cada día a la misma hora
 ! La incertidumbre mantiene la conducta aunque la mayoría de las veces no haya premio.
 @ C. B. Ferster y B. F. Skinner, «Schedules of Reinforcement», 1957
 # una-pausa | Una pausa cambia lo que haces
@@ -26,7 +26,7 @@ x La que llega a una hora fija
 - Lo que más ayudó no fue el mensaje. Fue tener delante un botón para no entrar.
 ? ¿Qué parte de la pausa funcionó mejor?
 * Poder decir que no en ese momento
-x Leer un mensaje para reflexionar
+x Leer un mensaje que invita a reflexionar
 x El color de la pantalla
 ! Muchas veces abrimos la app sin decidirlo. Preguntar basta para decidir.
 @ Grüning, Riedel y Lorenz-Spreen, PNAS, 2023 | https://doi.org/10.1073/pnas.2213114120
@@ -35,8 +35,8 @@ x El color de la pantalla
 - Con el móvil en otra sala salieron algo mejor, aunque nadie lo tocara.
 - Ojo: en 2022 otro equipo repitió el experimento con las mismas pruebas y no encontró diferencia.
 ? ¿Qué se puede afirmar hoy?
-* Que hay indicios, pero los resultados no siempre se repiten
-x Que está demostrado sin dudas
+* Que no está claro: no siempre se repite
+x Que está demostrado para todo el mundo y siempre
 x Que es mentira
 ! Un solo estudio llamativo no cierra una pregunta. Que otros lo repitan, sí ayuda.
 @ Ward y otros, «Brain Drain», Journal of the Association for Consumer Research, 2017 | https://doi.org/10.1086/691462
@@ -55,9 +55,9 @@ x Solo si es de alguien que conoces
 = 2010 | Harry Brignull les puso nombre: patrones oscuros. Esconder la baja o preseleccionar casillas también lo son.
 - En la Unión Europea, el Reglamento de Servicios Digitales prohíbe a las plataformas diseñar para engañar o manipular a quien las usa.
 ? ¿Cuál es un patrón oscuro?
-* Que darse de baja cueste mucho más que apuntarse
+* Que darse de baja cueste más que apuntarse
 x Un botón grande y claro
-x Pedir confirmación antes de borrar algo
+x Que pidan confirmación antes de borrar una foto
 ! Si entrar es un toque y salir son diez, no es un descuido.
 @ Reglamento (UE) 2022/2065, artículo 25 | https://eur-lex.europa.eu/eli/reg/2022/2065/oj
 
@@ -79,7 +79,7 @@ x Solo influye si es exacta
 ? «Tres millonarios dejaron la universidad». ¿Qué falta?
 * Los que la dejaron y no se hicieron ricos
 x Más millonarios
-x Saber qué estudiaban
+x Saber qué carrera estudiaba cada uno
 ! Se llama sesgo de supervivencia: solo se ve a quien llegó.
 @ A. Wald, «A Method of Estimating Plane Vulnerability Based on Damage of Survivors», 1943
 # monty-hall | Tres puertas y un coche
@@ -98,7 +98,7 @@ x Da igual, es al 50 %
 - El mismo teatro y las mismas obras. Solo cambiaba lo gastado.
 ? ¿Qué debería contar al decidir si sigues?
 * Lo que ganas o pierdes desde ahora
-x Lo que ya has gastado
+x Lo que ya has gastado hasta este momento
 x El tiempo que llevas
 ! Lo gastado es igual en las dos opciones, así que no sirve para elegir.
 @ Arkes y Blumer, «The Psychology of Sunk Cost», 1985 | https://doi.org/10.1016/0749-5978(85)90049-4
@@ -129,8 +129,8 @@ x Más seguro
 = 4 veces | Esas moléculas dispersan la luz azul unas cuatro veces más que la roja.
 - El azul rebota por todas partes y te llega desde todo el cielo. Al atardecer la luz cruza más aire, pierde el azul y queda el rojo.
 ? ¿Por qué es rojo el atardecer?
-* La luz cruza más aire y pierde el azul por el camino
-x El Sol se enfría por la tarde
+* La luz pierde el azul al cruzar más aire
+x El Sol se enfría un poco al acabar la tarde
 x El mar refleja otro color
 ! Es el mismo efecto que hace azul el cielo a mediodía.
 @ NASA Space Place, «Why Is the Sky Blue?» | https://spaceplace.nasa.gov/blue-sky/en/
@@ -139,7 +139,7 @@ x El mar refleja otro color
 = 23,4° | Es lo que está inclinado el eje de la Tierra. De ahí salen las estaciones.
 - Medio año, el norte mira hacia el Sol: luz más directa y días más largos. El otro medio, le toca al sur.
 ? ¿Por qué hace calor en verano?
-* Porque la luz llega más directa y el día dura más
+* Porque la luz llega más directa
 x Porque la Tierra está más cerca del Sol
 x Porque el Sol brilla más
 ! Si fuera por la distancia, sería verano a la vez en todo el planeta.
@@ -181,7 +181,7 @@ x Solo fallaría en la montaña
 - Por eso cada lección de Contragolpe acaba con una pregunta y vuelve a los pocos días.
 ? Tienes un examen en una semana. ¿Qué ayuda más?
 * Intentar recordarlo sin mirar
-x Leerlo otra vez
+x Leerlo otra vez con más atención
 x Subrayar más
 ! Cuesta más, y ese esfuerzo es lo que lo fija.
 @ Roediger y Karpicke, «Test-Enhanced Learning», Psychological Science, 2006 | https://doi.org/10.1111/j.1467-9280.2006.01693.x
@@ -192,7 +192,7 @@ x Subrayar más
 = 1799 | Soldados franceses encuentran en Egipto una losa con el mismo decreto en tres escrituras: jeroglífica, demótica y griega.
 - El griego sí se sabía leer. En 1822, Champollion usó esa pista, y lo que sabía de copto, para descifrar el resto.
 ? ¿Por qué fue tan útil la piedra?
-* Porque repetía el mismo texto en una lengua conocida
+* Porque repetía el texto en griego
 x Porque era la más antigua
 x Porque llevaba dibujos explicativos
 ! Para descifrar algo, ayuda tener una traducción al lado.
@@ -225,7 +225,7 @@ x Un libro antiguo
 ? ¿Qué demostraba la diferencia de sombras?
 * Que la superficie de la Tierra es curva
 x Que el Sol está cerca
-x Que Alejandría está más alta
+x Que Alejandría está a mayor altura que Siena
 ! Con el Sol tan lejos, en una Tierra plana las dos sombras serían iguales.
 @ American Physical Society, «Eratosthenes Measures the Earth», 2006
 # petrov | El hombre que no pulsó
@@ -275,7 +275,7 @@ x Te quedas igual
 - El TIN es solo el interés. La TAE añade comisiones y gastos, y tiene en cuenta cada cuánto pagas.
 - Por eso, para comparar dos préstamos del mismo plazo, se mira la TAE.
 ? El préstamo A tiene menos TIN y más TAE que el B. ¿Qué te dice eso?
-* Que A lleva más gastos y puede salir más caro
+* Que A puede salir más caro
 x Que A es más barato
 x Que el banco se ha equivocado
 ! Si las dos cifras están muy separadas, busca las comisiones.
@@ -285,9 +285,9 @@ x Que el banco se ha equivocado
 = 67 meses | Es lo que tardarías en terminar: más de cinco años y medio.
 - Habrás pagado unos 660 € solo de intereses. Pagando 50 € al mes, son dos años y unos 220 €.
 ? ¿Por qué se alarga tanto con 25 €?
-* Porque al principio dos tercios de la cuota son intereses
+* Porque casi todo son intereses
 x Porque el banco cobra dos veces
-x Porque el tipo sube cada mes
+x Porque el tipo de interés sube cada mes
 ! El primer mes, de 25 €, unos 17 son intereses. Solo 8 bajan la deuda.
 @ Cálculo propio con interés mensual del 20 % / 12
 # comisiones | Un 1 % que no se nota
@@ -339,7 +339,7 @@ x ejemplo-com.net/ejemplo.com
 - Conexión privada y web de fiar son dos preguntas distintas.
 ? Una web tiene candado. ¿Qué sabes seguro?
 * Que la conexión va cifrada
-x Que la empresa es real
+x Que la empresa que hay detrás es real
 x Que no tiene virus
 ! Puedes hablar en privado con un estafador.
 @ Let's Encrypt, «How It Works» | https://letsencrypt.org/how-it-works/
@@ -369,7 +369,7 @@ x Una contraseña muy larga
 - En el iPhone, al compartir, toca «Opciones» y desactiva la ubicación.
 ? ¿Cuándo es más probable que viaje la ubicación?
 * Al enviar la foto original como archivo
-x Al hacer una captura de pantalla
+x Al compartir una captura de pantalla de la foto
 x Al imprimirla
 ! Una captura es una imagen nueva: no hereda el lugar de la foto.
 @ Apple, «Gestionar los metadatos de ubicación en Fotos» | https://support.apple.com/es-es/guide/personal-safety/ips0d7a5df82/web
@@ -381,7 +381,7 @@ x Al imprimirla
 - La relación exacta entre la sal y la paga no está clara. Plinio la menciona, pero sin decir que se cobrara en sacos.
 ? ¿Qué es seguro?
 * Que la palabra está emparentada con «sal»
-x Que los soldados cobraban en sal
+x Que los soldados romanos cobraban su paga en sal
 x Que la sal valía más que el oro
 ! Que el origen de una palabra sea real no hace cierta la historia que la acompaña.
 @ RAE, Diccionario de la lengua española, «salario» | https://dle.rae.es/salario
@@ -411,7 +411,7 @@ x Del japonés
 - Del título de otro de sus libros, «al-yabr», salió «álgebra».
 ? ¿Qué es un algoritmo?
 * Una serie de pasos para resolver algo
-x Un ordenador que piensa
+x Un ordenador que piensa por su cuenta
 x Un tipo de red social
 ! Una receta de cocina también lo es.
 @ Encyclopaedia Britannica, «al-Khwārizmī» | https://www.britannica.com/biography/al-Khwarizmi
@@ -443,7 +443,7 @@ x Un anillo de oro
 - Es la proyección de Mercator, de 1569. Estira lo que está cerca de los polos para que los rumbos salgan rectos. Era ideal para navegar.
 ? ¿Qué conserva bien un mapa de Mercator?
 * Los ángulos y los rumbos
-x El tamaño de los países
+x El tamaño real de los países
 x Las distancias
 ! Ningún mapa plano puede conservarlo todo. Cada uno elige qué deforma.
 @ USGS, «Map Projections» | https://pubs.usgs.gov/gip/70047422/report.pdf
@@ -463,7 +463,7 @@ x Una oficina mundial
 - El Sáhara ronda los 9 millones: es el mayor desierto cálido.
 ? ¿Qué hace que un lugar sea un desierto?
 * Que apenas llueva o nieve
-x Que tenga dunas
+x Que tenga dunas y mucha arena
 x Que haga mucho calor
 ! Por eso un sitio cubierto de hielo puede serlo.
 @ British Antarctic Survey, «Antarctica factsheet» | https://www.bas.ac.uk/about/antarctica/
@@ -483,7 +483,7 @@ x Nada
 - Y la cima más alejada del centro de la Tierra es el Chimborazo, en Ecuador. El planeta abulta un poco más por el ecuador.
 ? ¿Por qué hay tres respuestas?
 * Porque depende de desde dónde midas
-x Porque nadie se pone de acuerdo
+x Porque los geógrafos no se ponen de acuerdo
 x Porque las montañas crecen
 ! Antes de discutir un récord, pregunta cómo se mide.
 @ NOAA, «What is the highest point on Earth as measured from Earth's center?» | https://oceanservice.noaa.gov/facts/highestpoint.html

@@ -92,10 +92,10 @@
    ],
    "pregunta": {
     "texto": "¿Qué recompensa engancha más?",
-    "correcta": "La que llega a veces, sin saber cuándo",
+    "correcta": "La que llega a veces",
     "otras": [
      "La que llega siempre",
-     "La que llega a una hora fija"
+     "La que llega cada día a la misma hora"
     ],
     "porque": "La incertidumbre mantiene la conducta aunque la mayoría de las veces no haya premio."
    },
@@ -129,7 +129,7 @@
     "texto": "¿Qué parte de la pausa funcionó mejor?",
     "correcta": "Poder decir que no en ese momento",
     "otras": [
-     "Leer un mensaje para reflexionar",
+     "Leer un mensaje que invita a reflexionar",
      "El color de la pantalla"
     ],
     "porque": "Muchas veces abrimos la app sin decidirlo. Preguntar basta para decidir."
@@ -158,9 +158,9 @@
    ],
    "pregunta": {
     "texto": "¿Qué se puede afirmar hoy?",
-    "correcta": "Que hay indicios, pero los resultados no siempre se repiten",
+    "correcta": "Que no está claro: no siempre se repite",
     "otras": [
-     "Que está demostrado sin dudas",
+     "Que está demostrado para todo el mundo y siempre",
      "Que es mentira"
     ],
     "porque": "Un solo estudio llamativo no cierra una pregunta. Que otros lo repitan, sí ayuda."
@@ -221,10 +221,10 @@
    ],
    "pregunta": {
     "texto": "¿Cuál es un patrón oscuro?",
-    "correcta": "Que darse de baja cueste mucho más que apuntarse",
+    "correcta": "Que darse de baja cueste más que apuntarse",
     "otras": [
      "Un botón grande y claro",
-     "Pedir confirmación antes de borrar algo"
+     "Que pidan confirmación antes de borrar una foto"
     ],
     "porque": "Si entrar es un toque y salir son diez, no es un descuido."
    },
@@ -287,7 +287,7 @@
     "correcta": "Los que la dejaron y no se hicieron ricos",
     "otras": [
      "Más millonarios",
-     "Saber qué estudiaban"
+     "Saber qué carrera estudiaba cada uno"
     ],
     "porque": "Se llama sesgo de supervivencia: solo se ve a quien llegó."
    },
@@ -347,7 +347,7 @@
     "texto": "¿Qué debería contar al decidir si sigues?",
     "correcta": "Lo que ganas o pierdes desde ahora",
     "otras": [
-     "Lo que ya has gastado",
+     "Lo que ya has gastado hasta este momento",
      "El tiempo que llevas"
     ],
     "porque": "Lo gastado es igual en las dos opciones, así que no sirve para elegir."
@@ -439,9 +439,9 @@
    ],
    "pregunta": {
     "texto": "¿Por qué es rojo el atardecer?",
-    "correcta": "La luz cruza más aire y pierde el azul por el camino",
+    "correcta": "La luz pierde el azul al cruzar más aire",
     "otras": [
-     "El Sol se enfría por la tarde",
+     "El Sol se enfría un poco al acabar la tarde",
      "El mar refleja otro color"
     ],
     "porque": "Es el mismo efecto que hace azul el cielo a mediodía."
@@ -471,7 +471,7 @@
    ],
    "pregunta": {
     "texto": "¿Por qué hace calor en verano?",
-    "correcta": "Porque la luz llega más directa y el día dura más",
+    "correcta": "Porque la luz llega más directa",
     "otras": [
      "Porque la Tierra está más cerca del Sol",
      "Porque el Sol brilla más"
@@ -604,7 +604,7 @@
     "texto": "Tienes un examen en una semana. ¿Qué ayuda más?",
     "correcta": "Intentar recordarlo sin mirar",
     "otras": [
-     "Leerlo otra vez",
+     "Leerlo otra vez con más atención",
      "Subrayar más"
     ],
     "porque": "Cuesta más, y ese esfuerzo es lo que lo fija."
@@ -634,7 +634,7 @@
    ],
    "pregunta": {
     "texto": "¿Por qué fue tan útil la piedra?",
-    "correcta": "Porque repetía el mismo texto en una lengua conocida",
+    "correcta": "Porque repetía el texto en griego",
     "otras": [
      "Porque era la más antigua",
      "Porque llevaba dibujos explicativos"
@@ -734,7 +734,7 @@
     "correcta": "Que la superficie de la Tierra es curva",
     "otras": [
      "Que el Sol está cerca",
-     "Que Alejandría está más alta"
+     "Que Alejandría está a mayor altura que Siena"
     ],
     "porque": "Con el Sol tan lejos, en una Tierra plana las dos sombras serían iguales."
    },
@@ -886,7 +886,7 @@
    ],
    "pregunta": {
     "texto": "El préstamo A tiene menos TIN y más TAE que el B. ¿Qué te dice eso?",
-    "correcta": "Que A lleva más gastos y puede salir más caro",
+    "correcta": "Que A puede salir más caro",
     "otras": [
      "Que A es más barato",
      "Que el banco se ha equivocado"
@@ -918,10 +918,10 @@
    ],
    "pregunta": {
     "texto": "¿Por qué se alarga tanto con 25 €?",
-    "correcta": "Porque al principio dos tercios de la cuota son intereses",
+    "correcta": "Porque casi todo son intereses",
     "otras": [
      "Porque el banco cobra dos veces",
-     "Porque el tipo sube cada mes"
+     "Porque el tipo de interés sube cada mes"
     ],
     "porque": "El primer mes, de 25 €, unos 17 son intereses. Solo 8 bajan la deuda."
    },
@@ -1078,7 +1078,7 @@
     "texto": "Una web tiene candado. ¿Qué sabes seguro?",
     "correcta": "Que la conexión va cifrada",
     "otras": [
-     "Que la empresa es real",
+     "Que la empresa que hay detrás es real",
      "Que no tiene virus"
     ],
     "porque": "Puedes hablar en privado con un estafador."
@@ -1171,7 +1171,7 @@
     "texto": "¿Cuándo es más probable que viaje la ubicación?",
     "correcta": "Al enviar la foto original como archivo",
     "otras": [
-     "Al hacer una captura de pantalla",
+     "Al compartir una captura de pantalla de la foto",
      "Al imprimirla"
     ],
     "porque": "Una captura es una imagen nueva: no hereda el lugar de la foto."
@@ -1202,7 +1202,7 @@
     "texto": "¿Qué es seguro?",
     "correcta": "Que la palabra está emparentada con «sal»",
     "otras": [
-     "Que los soldados cobraban en sal",
+     "Que los soldados romanos cobraban su paga en sal",
      "Que la sal valía más que el oro"
     ],
     "porque": "Que el origen de una palabra sea real no hace cierta la historia que la acompaña."
@@ -1296,7 +1296,7 @@
     "texto": "¿Qué es un algoritmo?",
     "correcta": "Una serie de pasos para resolver algo",
     "otras": [
-     "Un ordenador que piensa",
+     "Un ordenador que piensa por su cuenta",
      "Un tipo de red social"
     ],
     "porque": "Una receta de cocina también lo es."
@@ -1390,7 +1390,7 @@
     "texto": "¿Qué conserva bien un mapa de Mercator?",
     "correcta": "Los ángulos y los rumbos",
     "otras": [
-     "El tamaño de los países",
+     "El tamaño real de los países",
      "Las distancias"
     ],
     "porque": "Ningún mapa plano puede conservarlo todo. Cada uno elige qué deforma."
@@ -1454,7 +1454,7 @@
     "texto": "¿Qué hace que un lugar sea un desierto?",
     "correcta": "Que apenas llueva o nieve",
     "otras": [
-     "Que tenga dunas",
+     "Que tenga dunas y mucha arena",
      "Que haga mucho calor"
     ],
     "porque": "Por eso un sitio cubierto de hielo puede serlo."
@@ -1517,7 +1517,7 @@
     "texto": "¿Por qué hay tres respuestas?",
     "correcta": "Porque depende de desde dónde midas",
     "otras": [
-     "Porque nadie se pone de acuerdo",
+     "Porque los geógrafos no se ponen de acuerdo",
      "Porque las montañas crecen"
     ],
     "porque": "Antes de discutir un récord, pregunta cómo se mide."
