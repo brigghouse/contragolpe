@@ -30,7 +30,7 @@ final class RecorridoUITests: XCTestCase {
     }
 
     func testBienvenidaYUnaLeccion() {
-        let app = lanzar("-bienvenida", "NO")
+        let app = lanzar()
         XCTAssertTrue(que(app, "bienvenida.ver").waitForExistence(timeout: 30))
         foto("bienvenida")
         toca(app, "bienvenida.ver")

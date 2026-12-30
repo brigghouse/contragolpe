@@ -73,11 +73,11 @@ private func biblioteca() throws -> Biblioteca {
     var p = Progreso()
     p.recibir(.x, ahora: hoy); p.recibir(.x, ahora: hoy)
     #expect(p.golpes.count == 1)
-    #expect(p.balance(dias: 7, ahora: hoy, calendario: cal) == (0, 0))
+    do { let b = p.balance(dias: 7, ahora: hoy, calendario: cal); #expect(b.intentos == 0 && b.parados == 0) }
     p.decidir(entrar: false, app: .x, ahora: hoy)
     p.recibir(.x, ahora: hoy); p.decidir(entrar: true, app: .x, ahora: hoy)
-    #expect(p.balance(dias: 7, ahora: hoy, calendario: cal) == (2, 1))
-    #expect(p.balance(dias: 7, ahora: dentro(8), calendario: cal) == (0, 0))
+    do { let b = p.balance(dias: 7, ahora: hoy, calendario: cal); #expect(b.intentos == 2 && b.parados == 1) }
+    do { let b = p.balance(dias: 7, ahora: dentro(8), calendario: cal); #expect(b.intentos == 0 && b.parados == 0) }
 }
 
 @Test func elAlmacenGuardaYApartaLoIlegible() throws {
