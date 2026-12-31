@@ -24,6 +24,8 @@ struct AjustesVista: View {
                 }
                 Section("Privacidad") {
                     Text("Sin cuenta, sin anuncios y sin conexión. Lo que haces se guarda solo en este iPhone.")
+                    if let u = URL(string: "https://brigghouse.github.io/contragolpe/privacidad.html") { Link("Política de privacidad", destination: u) }
+                    Text("Contragolpe es una app independiente. Los nombres de otras apps son de sus dueños y solo sirven para que elijas cuál poner en guardia.")
                 }
                 Section {
                     Button("Borrar mi progreso", role: .destructive) { preguntar = true }.accessibilityIdentifier("ajustes.borrar")
@@ -52,7 +54,7 @@ struct BienvenidaVista: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 22) {
                     TextoCartel("Las redes atacan. Tú, contragolpe.", 60).accessibilityAddTraits(.isHeader)
-                    Text("Vas a abrir Instagram sin pensarlo. Antes sale una lección de un minuto. Luego decides si entras.")
+                    Text("Vas a abrir una red social sin pensarlo. Antes sale una lección de un minuto. Luego decides si entras.")
                     Text("Cinco al día y se acaba. Aquí no hay nada infinito.")
                 }
                 .font(.title3.weight(.semibold))

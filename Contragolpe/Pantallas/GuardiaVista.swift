@@ -41,7 +41,8 @@ struct GuardiaVista: View {
                         .accessibilityElement(children: .combine)
                     }
                     Button("Abrir Atajos", systemImage: "arrow.up.forward.app") {
-                        if let u = URL(string: "shortcuts://create-automation") { abrir(u) }
+                        guard let directa = URL(string: "shortcuts://create-automation"), let atajos = URL(string: "shortcuts://") else { return }
+                        abrir(directa) { bien in if !bien { abrir(atajos) } }
                     }
                     .accessibilityIdentifier("guardia.atajos")
                 } header: {

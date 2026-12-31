@@ -105,7 +105,7 @@ final class RecorridoUITests: XCTestCase {
     /// Las capturas de la ficha. Solo las hace el flujo `capturas`.
     func testTienda() throws {
         try XCTSkipUnless(ProcessInfo.processInfo.environment["CAPTURAS_TIENDA"] == "1")
-        let golpe = lanzar("-sinBienvenida", "-golpe", "instagram")
+        let golpe = lanzar("-sinBienvenida", "-golpe", "otra")
         XCTAssertTrue(que(golpe, "golpe.app").waitForExistence(timeout: 60))
         foto("tienda-1-golpe")
         toca(golpe, "leccion.seguir"); toca(golpe, "leccion.seguir")
