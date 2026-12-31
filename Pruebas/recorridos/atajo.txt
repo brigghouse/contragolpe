@@ -1,8 +1,21 @@
 # La automatización de verdad, montada en la app Atajos del simulador como en el iPhone.
 abre -sinBienvenida
 url shortcuts://create-automation
+toca Cuando se abra o se cier
+espera Ejecutar inmediatamente
+toca Ejecutar inmediatamente
+toca Seleccionar
 mira
-quiza Continuar
-toca App
+toca Recordatorios
 mira
-captura condicion
+toca @352,95
+mira
+toca @320,85
+mira
+toca Crear nuevo atajo
+mira
+escribe Buscar acciones = contragolpe
+mira
+toca Dar un contragolpe
+mira
+captura accion
