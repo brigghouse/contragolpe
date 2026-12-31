@@ -6,13 +6,14 @@ struct GuardiaVista: View {
     @Environment(Estado.self) private var estado
     @Environment(\.openURL) private var abrir
 
+    // Nombres comprobados en un iPhone 13 con iOS 26.6. El botón abre ya la lista de «Automatización personal».
     private let pasos = [
-        "En Atajos, abre Automatización y toca + para crear una nueva.",
-        "Elige «App» y selecciona una sola red social. Deja marcado «Se abre».",
+        "Toca «Abrir Atajos», aquí debajo. Baja hasta «App» y tócala.",
+        "En «Seleccionar», marca una sola red social. Deja marcado «Se abre».",
         "Marca «Ejecutar inmediatamente» y toca «Siguiente».",
-        "Crea un atajo nuevo y busca la acción «Dar un contragolpe».",
-        "En la acción, elige la misma red social. Guarda.",
-        "Ábrela. Debería salir una lección.",
+        "Toca «Crear nuevo atajo», busca «contragolpe» y elige «Dar un contragolpe».",
+        "Toca «App» en la acción y elige la misma red social. Guarda con el tic azul.",
+        "Abre la red social. Debería salir una lección.",
     ]
 
     var body: some View {
