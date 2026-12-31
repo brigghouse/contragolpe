@@ -101,4 +101,28 @@ final class RecorridoUITests: XCTestCase {
         toca(app, "golpe.no")
         foto("grande cierre")
     }
+
+    /// Las capturas de la ficha. Solo las hace el flujo `capturas`.
+    func testTienda() throws {
+        try XCTSkipUnless(ProcessInfo.processInfo.environment["CAPTURAS_TIENDA"] == "1")
+        let golpe = lanzar("-sinBienvenida", "-golpe", "instagram")
+        XCTAssertTrue(que(golpe, "golpe.app").waitForExistence(timeout: 60))
+        foto("tienda-1-golpe")
+        toca(golpe, "leccion.seguir"); toca(golpe, "leccion.seguir")
+        sleep(1); foto("tienda-2-leccion")
+        leer(golpe)
+        toca(golpe, "respuesta.buena")
+        XCTAssertTrue(que(golpe, "golpe.no").waitForExistence(timeout: 5))
+        sleep(1); foto("tienda-3-pregunta")
+        golpe.terminate()
+
+        let app = lanzar("-sinBienvenida", "-ejemplo")
+        XCTAssertTrue(que(app, "hoy.balance").waitForExistence(timeout: 60))
+        foto("tienda-5-hoy")
+        app.tabBars.buttons["Temas"].tap()
+        XCTAssertTrue(que(app, "tema.dinero").waitForExistence(timeout: 10))
+        sleep(1); foto("tienda-4-temas")
+        app.tabBars.buttons["Guardia"].tap()
+        sleep(1); foto("tienda-6-guardia")
+    }
 }
