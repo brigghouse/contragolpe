@@ -58,6 +58,9 @@ public struct Progreso: Codable, Equatable, Sendable {
         if golpes.count > 2000 { golpes.removeFirst(golpes.count - 2000) }
     }
 
+    /// Ha saltado para esa app y aún no se ha elegido entre entrar y no entrar.
+    public func sinDecidir(_ app: AppVigilada) -> Bool { golpes.last { $0.app == app }.map { $0.entro == nil } ?? false }
+
     public mutating func decidir(entrar: Bool, app: AppVigilada, ahora: Date) {
         if let i = golpes.lastIndex(where: { $0.app == app && $0.entro == nil }) { golpes[i].entro = entrar }
         if entrar { pases[app.rawValue] = ahora.addingTimeInterval(Double(minutosDePase) * 60) }

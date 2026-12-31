@@ -39,6 +39,11 @@ struct LeccionVista: View {
         .sensoryFeedback(trigger: elegida) { _, n in n.map { $0 == l.pregunta.correcta ? .success : .error } }
     }
 
+    private var nombreDeLaApp: String {
+        guard let a = sesion.app, a != .otra else { return "la app" }
+        return a.nombre
+    }
+
     // MARK: Cabecera
 
     private var cabecera: some View {
@@ -72,7 +77,7 @@ struct LeccionVista: View {
         } else if paso == 0 {
             VStack(alignment: .leading, spacing: 18) {
                 if let app = sesion.app {
-                    Text("Ibas a abrir \(app.nombre)").font(.headline)
+                    Text(app == .otra ? "Ibas a abrir una app" : "Ibas a abrir \(app.nombre)").font(.headline)
                         .accessibilityIdentifier("golpe.app")
                 } else if let t = estado.biblioteca.tema(l.tema) {
                     Label(t.nombre, systemImage: t.simbolo).font(.headline)
@@ -156,7 +161,7 @@ struct LeccionVista: View {
                             : "Hoy ya van \(n). Bloquea el iPhone o vuelve a la pantalla de inicio.").font(.title3.weight(.semibold))
             case .dentro:
                 TextoCartel("Ya puedes entrar.", 62)
-                Text("Abre \(sesion.app?.nombre ?? "la app") desde la pantalla de inicio. Durante \(estado.progreso.minutosDePase) minutos no saldrá otra lección.")
+                Text("Abre \(nombreDeLaApp) desde la pantalla de inicio. Durante \(estado.progreso.minutosDePase) minutos no saldrá otra lección.")
                     .font(.title3.weight(.semibold))
             }
         }
@@ -176,7 +181,7 @@ struct LeccionVista: View {
             } else if let app = sesion.app {
                 if elegida != nil {
                     Button("No entrar") { salir(app) }.buttonStyle(lleno).accessibilityIdentifier("golpe.no")
-                    Button("Abrir \(app.nombre)") { entrar(app) }.buttonStyle(borde).accessibilityIdentifier("golpe.si")
+                    Button(app == .otra ? "Entrar" : "Abrir \(app.nombre)") { entrar(app) }.buttonStyle(borde).accessibilityIdentifier("golpe.si")
                 } else { salidaRapida }
             } else if elegida != nil {
                 Button("Otra lección") { estado.otra(tras: l) }.buttonStyle(borde).accessibilityIdentifier("leccion.otra")
@@ -198,8 +203,11 @@ struct LeccionVista: View {
 
     @ViewBuilder private var botonesRapidos: some View {
         if let app = sesion.app {
-            Button("No entrar") { salir(app) }.frame(maxWidth: .infinity, minHeight: 44).accessibilityIdentifier("golpe.no")
-            Button("Entrar sin leer") { entrar(app) }.frame(maxWidth: .infinity, minHeight: 44).accessibilityIdentifier("golpe.si")
+            // El marco va dentro del botón: fuera, solo responde el texto.
+            Button { salir(app) } label: { Text("No entrar").frame(maxWidth: .infinity, minHeight: 44).contentShape(.rect) }
+                .accessibilityIdentifier("golpe.no")
+            Button { entrar(app) } label: { Text("Entrar sin leer").frame(maxWidth: .infinity, minHeight: 44).contentShape(.rect) }
+                .accessibilityIdentifier("golpe.si")
         }
     }
 

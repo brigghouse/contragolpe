@@ -69,6 +69,19 @@ private func biblioteca() throws -> Biblioteca {
     #expect(!p.hayPase(.tiktok, ahora: hoy))
 }
 
+@Test func trasDecidirLaSiguienteVezEsOtroIntento() {
+    var p = Progreso()
+    #expect(!p.sinDecidir(.instagram))
+    p.recibir(.instagram, ahora: hoy)
+    #expect(p.sinDecidir(.instagram) && !p.sinDecidir(.tiktok))
+    p.recibir(.tiktok, ahora: hoy)
+    #expect(p.sinDecidir(.instagram))
+    p.decidir(entrar: false, app: .instagram, ahora: hoy)
+    #expect(!p.sinDecidir(.instagram) && p.sinDecidir(.tiktok))
+    p.recibir(.instagram, ahora: hoy)
+    #expect(p.sinDecidir(.instagram))
+}
+
 @Test func elBalanceCuentaSoloLoDecidido() {
     var p = Progreso()
     p.recibir(.x, ahora: hoy); p.recibir(.x, ahora: hoy)

@@ -27,7 +27,7 @@ struct DarContragolpe: AppIntent {
     @MainActor
     func perform() async throws -> some IntentResult {
         let estado = Estado.compartido
-        guard !estado.hayPase(app.vigilada) else { return .result() }
+        guard !estado.hayPase(app.vigilada), estado.hayLecciones else { return .result() }
         if systemContext.currentMode.canContinueInForeground {
             try await continueInForeground(alwaysConfirm: false)
         }

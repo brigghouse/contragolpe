@@ -59,8 +59,8 @@ struct HoyVista: View {
             TextoCartel("Por hoy, ya está.", 50)
             Text("Has hecho \(hechas) lecciones. Mañana habrá más.").font(.title3.weight(.semibold))
             Spacer(minLength: 24)
-            Button("Hacer una más") { estado.empezar() }
-                .font(.headline).frame(minHeight: 44).accessibilityIdentifier("hoy.unaMas")
+            Button { estado.empezar() } label: { Text("Hacer una más").font(.headline).frame(minHeight: 44).contentShape(.rect) }
+                .accessibilityIdentifier("hoy.unaMas")
         }
         .padding(22)
         .frame(maxWidth: .infinity, minHeight: 300, alignment: .leading)

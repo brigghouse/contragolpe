@@ -55,13 +55,19 @@ final class Estado {
 
     // MARK: Apps vigiladas
 
+    /// Con todos los temas desactivados no hay nada que enseñar, y la red social se abre como siempre.
+    var hayLecciones: Bool { biblioteca.siguiente(progreso, ahora: .now) != nil }
+
     func hayPase(_ app: AppVigilada) -> Bool { progreso.hayPase(app, ahora: .now) }
 
     func recibir(_ app: AppVigilada) {
+        let aMedias = sesion?.app == app && progreso.sinDecidir(app)
         cambiar { $0.recibir(app, ahora: .now) }
-        // Si ya había una lección a medias para esa app, se sigue con ella.
-        if let s = sesion, s.app == app { return }
-        if let l = biblioteca.siguiente(progreso, ahora: .now) { sesion = Sesion(leccion: l, app: app) }
+        // Una lección a medias para esa app sigue donde estaba. Si ya se decidió, su despedida puede seguir
+        // en pantalla desde la última vez: hay que cambiarla por otra lección.
+        if aMedias { return }
+        let anterior = sesion.map { [$0.leccion.id] } ?? []
+        sesion = biblioteca.siguiente(progreso, ahora: .now, saltando: Set(anterior)).map { Sesion(leccion: $0, app: app) }
     }
 
     func decidir(entrar: Bool, app: AppVigilada) { cambiar { $0.decidir(entrar: entrar, app: app, ahora: .now) } }
@@ -95,7 +101,7 @@ final class Estado {
         }
         for l in biblioteca.lecciones.suffix(3) { p.contestar(l.id, bien: true, ahora: .now) }
         for i in (0..<18).reversed() {
-            let app: AppVigilada = i % 3 == 0 ? .tiktok : .instagram
+            let app = AppVigilada.otra
             let f = Date.now.addingTimeInterval(-Double(i) * 30_000)
             p.recibir(app, ahora: f); p.decidir(entrar: i % 3 == 1, app: app, ahora: f)
         }

@@ -12,7 +12,7 @@ struct GuardiaVista: View {
         "En «Seleccionar», marca una sola red social. Deja marcado «Se abre».",
         "Marca «Ejecutar inmediatamente» y toca «Siguiente».",
         "Toca «Crear nuevo atajo», busca «contragolpe» y elige «Dar un contragolpe».",
-        "Toca «App» en la acción y elige la misma red social. Guarda con el tic azul.",
+        "Toca «App» en la acción y elige la misma red social, u «Otra app» si no sale. Guarda con el tic azul.",
         "Abre la red social. Debería salir una lección.",
     ]
 
