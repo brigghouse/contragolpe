@@ -8,7 +8,7 @@ struct GuardiaVista: View {
 
     // Nombres comprobados en un iPhone 13 con iOS 26.6. El botón abre ya la lista de «Automatización personal».
     private let pasos = [
-        "Toca «Abrir Atajos», aquí debajo. Baja hasta «App» y tócala.",
+        "Toca «Abrir Atajos», aquí debajo. Si no sale la lista, toca «Nueva automatización» o «+». Baja hasta «App» y tócala.",
         "En «Seleccionar», marca una sola red social. Deja marcado «Se abre».",
         "Marca «Ejecutar inmediatamente» y toca «Siguiente».",
         "Toca «Crear nuevo atajo», busca «contragolpe» y elige «Dar un contragolpe».",

@@ -2,23 +2,22 @@
 # «App» sale detrás de la barra de búsqueda: hay que bajar antes de tocarla.
 abre -limpio -sinBienvenida
 url shortcuts://create-automation
+# Si Atajos ya estaba abierta, a veces se queda en la pestaña y no abre la lista.
+quiza Nueva automatización
 espera Momento del día
 baja
-mira
 toca Cuando se abra o se cier
-mira
+espera Ejecutar inmediatamente
 captura disparador
 toca Seleccionar
-mira
-quiza Recordatorios
-mira
+espera Seleccionar app
+toca Calendario
 captura apps
-toca @352,95
+toca OK
 mira
 toca Ejecutar inmediatamente
-mira
 captura inmediatamente
-quiza Siguiente
+toca Siguiente
 mira
 captura siguiente
 toca Crear nuevo atajo
@@ -38,21 +37,33 @@ captura elegir
 toca Otra app
 mira
 captura elegida
-toca @352,95
+toca @352,85
 mira
 captura guardada
-icono Recordatorios
+icono Calendario
 pausa 10
 mira
 captura salta
 espera golpe.app
+toca golpe.no
+espera golpe.cierre
+# La segunda vez sale otra lección, no la despedida que se quedó en pantalla.
+icono Calendario
+pausa 10
+mira
+captura salta otra vez
+espera golpe.app
 toca golpe.si
 espera golpe.cierre
 captura dentro
-# Con el pase puesto, la segunda vez no sale nada.
-icono Recordatorios
+# Con el pase puesto no sale nada y Calendario se queda delante.
+icono Calendario
 pausa 15
 mira
 captura con pase
 falta golpe.app
 falta golpe.cierre
+# Con una automatización ya hecha, qué enseña el botón de la guía.
+url shortcuts://create-automation
+mira
+captura segunda automatizacion
