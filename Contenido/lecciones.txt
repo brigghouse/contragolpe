@@ -283,9 +283,9 @@ x Que el banco se ha equivocado
 # pago-minimo | La cuota pequeña sale cara
 - Debes 1.000 € en una tarjeta al 20 % anual y pagas 25 € al mes. Parece cómodo.
 = 67 meses | Es lo que tardarías en terminar: más de cinco años y medio.
-- Habrás pagado unos 660 € solo de intereses. Pagando 50 € al mes, son dos años y unos 220 €.
+- Habrás pagado unos 660 € solo de intereses. Pagando 50 € al mes, son unos dos años y unos 225 €.
 ? ¿Por qué se alarga tanto con 25 €?
-* Porque casi todo son intereses
+* Porque la mayor parte son intereses
 x Porque el banco cobra dos veces
 x Porque el tipo de interés sube cada mes
 ! El primer mes, de 25 €, unos 17 son intereses. Solo 8 bajan la deuda.
@@ -387,13 +387,13 @@ x Que la sal valía más que el oro
 @ RAE, Diccionario de la lengua española, «salario» | https://dle.rae.es/salario
 # ojala | Un deseo que vino del árabe
 - «Ojalá» lleva dentro a Dios, aunque la diga quien no cree.
-- Viene del árabe hispánico «law šá lláh»: «si Dios quisiera».
+- Viene del árabe hispánico. La RAE lo explica hoy como «wa šá lláh», «y Dios ha querido». Antes decía «si Dios quiere».
 - Del árabe nos quedan también «almohada», «aceite», «azúcar» y «barrio». Muchas empiezan por «al», que era el artículo.
-? ¿Qué significaba «ojalá» en origen?
-* Si Dios quisiera
-x Que tengas suerte
-x Hasta mañana
-! Ocho siglos de convivencia dejaron miles de palabras.
+? ¿A quién nombra «ojalá» sin que se note?
+* A Dios
+x A un rey
+x A la suerte
+! El «alá» del final es Alá. Los expertos aún discuten la frase exacta de la que salió.
 @ RAE, Diccionario de la lengua española, «ojalá» | https://dle.rae.es/ojalá
 # robot | El robot nació en un teatro
 = 1920 | El escritor checo Karel Čapek publica una obra sobre trabajadores artificiales que acaban rebelándose.
@@ -434,7 +434,7 @@ x Fuerza
 x Una corona de laurel
 x Un anillo de oro
 ! La imagen ya contaba en campaña.
-@ RAE, Diccionario de la lengua española, «candidato» | https://dle.rae.es/candidato
+@ Merriam-Webster, «candidate» | https://www.merriam-webster.com/dictionary/candidate
 
 ## mundo | El mundo | globe.europe.africa
 # mercator | El mapa que te engañó en clase
@@ -466,7 +466,7 @@ x Una oficina mundial
 x Que tenga dunas y mucha arena
 x Que haga mucho calor
 ! Por eso un sitio cubierto de hielo puede serlo.
-@ British Antarctic Survey, «Antarctica factsheet» | https://www.bas.ac.uk/about/antarctica/
+@ Guinness World Records, «Largest desert» | https://www.guinnessworldrecords.com/world-records/largest-desert-(cold)
 # diomedes | Rusia y Estados Unidos, a la vista
 - En el estrecho de Bering hay dos islas pequeñas: Diomedes Mayor, rusa, y Diomedes Menor, estadounidense.
 = 4 km | Menos de cuatro las separan. Entre ellas pasa la línea internacional de cambio de fecha.
@@ -476,7 +476,7 @@ x Que haga mucho calor
 x Se retrocede un año
 x Nada
 ! En algún sitio tiene que empezar el día. Se acordó que fuera en medio del Pacífico.
-@ NASA Earth Observatory, «Diomede Islands» | https://earthobservatory.nasa.gov
+@ NASA Earth Observatory, «Yesterday and Tomorrow Islands» | https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/
 # mas-alta | Tres montañas más altas del mundo
 - El Everest gana si mides desde el nivel del mar: 8.849 metros.
 - El Mauna Kea, en Hawái, gana si mides desde su base en el fondo del océano: unos 10.000.

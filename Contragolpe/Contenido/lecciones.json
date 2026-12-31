@@ -913,12 +913,12 @@
      "texto": "Es lo que tardarías en terminar: más de cinco años y medio."
     },
     {
-     "texto": "Habrás pagado unos 660 € solo de intereses. Pagando 50 € al mes, son dos años y unos 220 €."
+     "texto": "Habrás pagado unos 660 € solo de intereses. Pagando 50 € al mes, son unos dos años y unos 225 €."
     }
    ],
    "pregunta": {
     "texto": "¿Por qué se alarga tanto con 25 €?",
-    "correcta": "Porque casi todo son intereses",
+    "correcta": "Porque la mayor parte son intereses",
     "otras": [
      "Porque el banco cobra dos veces",
      "Porque el tipo de interés sube cada mes"
@@ -1223,20 +1223,20 @@
      "texto": "«Ojalá» lleva dentro a Dios, aunque la diga quien no cree."
     },
     {
-     "texto": "Viene del árabe hispánico «law šá lláh»: «si Dios quisiera»."
+     "texto": "Viene del árabe hispánico. La RAE lo explica hoy como «wa šá lláh», «y Dios ha querido». Antes decía «si Dios quiere»."
     },
     {
      "texto": "Del árabe nos quedan también «almohada», «aceite», «azúcar» y «barrio». Muchas empiezan por «al», que era el artículo."
     }
    ],
    "pregunta": {
-    "texto": "¿Qué significaba «ojalá» en origen?",
-    "correcta": "Si Dios quisiera",
+    "texto": "¿A quién nombra «ojalá» sin que se note?",
+    "correcta": "A Dios",
     "otras": [
-     "Que tengas suerte",
-     "Hasta mañana"
+     "A un rey",
+     "A la suerte"
     ],
-    "porque": "Ocho siglos de convivencia dejaron miles de palabras."
+    "porque": "El «alá» del final es Alá. Los expertos aún discuten la frase exacta de la que salió."
    },
    "fuentes": [
     {
@@ -1365,8 +1365,8 @@
    },
    "fuentes": [
     {
-     "texto": "RAE, Diccionario de la lengua española, «candidato»",
-     "enlace": "https://dle.rae.es/candidato"
+     "texto": "Merriam-Webster, «candidate»",
+     "enlace": "https://www.merriam-webster.com/dictionary/candidate"
     }
    ]
   },
@@ -1461,8 +1461,8 @@
    },
    "fuentes": [
     {
-     "texto": "British Antarctic Survey, «Antarctica factsheet»",
-     "enlace": "https://www.bas.ac.uk/about/antarctica/"
+     "texto": "Guinness World Records, «Largest desert»",
+     "enlace": "https://www.guinnessworldrecords.com/world-records/largest-desert-(cold)"
     }
    ]
   },
@@ -1493,8 +1493,8 @@
    },
    "fuentes": [
     {
-     "texto": "NASA Earth Observatory, «Diomede Islands»",
-     "enlace": "https://earthobservatory.nasa.gov"
+     "texto": "NASA Earth Observatory, «Yesterday and Tomorrow Islands»",
+     "enlace": "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/"
     }
    ]
   },
