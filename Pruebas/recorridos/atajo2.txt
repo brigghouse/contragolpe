@@ -1,0 +1,47 @@
+# Lo mismo, pero sin elegir la app en la acción: es el despiste más fácil. iOS debe preguntarla al saltar.
+# «App» sale detrás de la barra de búsqueda: hay que bajar antes de tocarla.
+abre -limpio -sinBienvenida
+url shortcuts://create-automation
+# Si Atajos ya estaba abierta, a veces se queda en la pestaña y no abre la lista.
+quiza Nueva automatización
+espera Momento del día
+baja
+toca Cuando se abra o se cier
+espera Ejecutar inmediatamente
+captura disparador
+toca Seleccionar
+espera Seleccionar app
+toca Recordatorios
+captura apps
+toca OK
+mira
+toca Ejecutar inmediatamente
+captura inmediatamente
+toca Siguiente
+mira
+captura siguiente
+toca Crear nuevo atajo
+mira
+captura editor
+# El campo «Buscar acciones» no tiene nombre para el lector: se toca por su sitio y se escribe con el foco ya puesto.
+# «escribe» necesita tocar algo antes: la cobertura de la barra de estado no hace nada.
+toca @170,441
+mira
+escribe Red móvil = contragolpe
+mira
+captura buscar
+toca Dar un contragolpe
+mira
+captura accion
+toca OK
+mira
+captura guardada sin app
+icono Recordatorios
+pausa 10
+mira
+captura pregunta la app
+toca Otra app
+pausa 5
+mira
+captura salta
+espera golpe.app

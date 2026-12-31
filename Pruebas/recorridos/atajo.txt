@@ -23,9 +23,11 @@ captura siguiente
 toca Crear nuevo atajo
 mira
 captura editor
-quiza Buscar acciones
+# El campo «Buscar acciones» no tiene nombre para el lector: se toca por su sitio y se escribe con el foco ya puesto.
+# «escribe» necesita tocar algo antes: la cobertura de la barra de estado no hace nada.
+toca @170,441
 mira
-escribe Buscar acciones = contragolpe
+escribe Red móvil = contragolpe
 mira
 captura buscar
 toca Dar un contragolpe
@@ -37,7 +39,7 @@ captura elegir
 toca Otra app
 mira
 captura elegida
-toca @352,85
+toca OK
 mira
 captura guardada
 icono Calendario
