@@ -169,6 +169,10 @@
     {
      "texto": "Ward y otros, «Brain Drain», Journal of the Association for Consumer Research, 2017",
      "enlace": "https://doi.org/10.1086/691462"
+    },
+    {
+     "texto": "Ruiz Pardo y Minda, «Reexamining the brain drain effect», 2022",
+     "enlace": "https://pubmed.ncbi.nlm.nih.gov/36007374/"
     }
    ]
   },
@@ -245,7 +249,7 @@
     },
     {
      "dato": "25 o 45",
-     "texto": "Quienes vieron un 10 dijeron, de media, 25. Quienes vieron un 65, 45. La ruleta no tenía nada que ver."
+     "texto": "Con un 10 en la ruleta, la respuesta mediana fue 25. Con un 65, fue 45. Y la ruleta no tenía nada que ver."
     },
     {
      "texto": "Se llama anclaje. Por eso un precio tachado cambia lo que te parece barato."
@@ -276,10 +280,10 @@
      "texto": "Segunda Guerra Mundial. Los bombarderos vuelven con agujeros en las alas y el fuselaje. ¿Dónde pones el blindaje?"
     },
     {
-     "texto": "El matemático Abraham Wald hizo ver la trampa: solo estaban mirando los aviones que volvieron."
+     "texto": "La trampa: solo miras los que volvieron. El matemático Abraham Wald buscó cómo calcular el riesgo de los que faltaban."
     },
     {
-     "texto": "Los alcanzados en el motor no estaban en la muestra. Donde no había agujeros era donde más falta hacía blindar."
+     "texto": "Si apenas ves agujeros en los motores, quizá es que los alcanzados ahí cayeron. Que Wald mandara blindarlos es leyenda: no consta en sus notas."
     }
    ],
    "pregunta": {
@@ -294,6 +298,10 @@
    "fuentes": [
     {
      "texto": "A. Wald, «A Method of Estimating Plane Vulnerability Based on Damage of Survivors», 1943"
+    },
+    {
+     "texto": "American Mathematical Society, «The Legend of Abraham Wald», 2016",
+     "enlace": "https://www.ams.org/samplings/feature-column/fc-2016-06"
     }
    ]
   },
@@ -337,10 +345,10 @@
      "texto": "La película es mala, pero has pagado la entrada y te quedas. El dinero ya no vuelve: solo decides qué haces con la próxima hora."
     },
     {
-     "texto": "En un experimento, quienes pagaron el abono de teatro completo fueron a más obras en los meses siguientes que quienes lo compraron con descuento."
+     "texto": "En un experimento, quienes pagaron el abono de teatro completo fueron a más obras en la primera mitad de la temporada que quienes lo compraron con descuento."
     },
     {
-     "texto": "El mismo teatro y las mismas obras. Solo cambiaba lo gastado."
+     "texto": "El mismo teatro y las mismas obras. Solo cambiaba lo gastado. Unos seis meses después, la diferencia se había borrado."
     }
    ],
    "pregunta": {
@@ -864,8 +872,8 @@
    },
    "fuentes": [
     {
-     "texto": "Banco Central Europeo, «¿Qué es la inflación?»",
-     "enlace": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.es.html"
+     "texto": "Banco de España, «¿Qué es la inflación? ¿Cómo nos afecta?»",
+     "enlace": "https://clientebancario.bde.es/pcb/es/blog/que-es-la-inflacion--como-nos-afecta-.html"
     }
    ]
   },
@@ -895,8 +903,8 @@
    },
    "fuentes": [
     {
-     "texto": "Banco de España, Portal del Cliente Bancario",
-     "enlace": "https://clientebancario.bde.es"
+     "texto": "Banco de España, guía para financiar una compra",
+     "enlace": "https://www.bde.es/f/webbe/INF/MenuHorizontal/AreasActuacion/conducta/ficheros/Sesion6GuiaQuetengoquesabersivoyafinanciarunacompra.pdf"
     }
    ]
   },
@@ -971,10 +979,10 @@
      "texto": "Entre 2,99 € y 3,00 € hay un céntimo. Pero uno empieza por 2."
     },
     {
-     "texto": "Leemos de izquierda a derecha y la primera cifra fija la impresión. Los estudios han visto que 2,99 parece bastante más barato que 3,00."
+     "texto": "Leemos de izquierda a derecha y la primera cifra fija la impresión. En un experimento, 2,99 parecía más barato que 3,00."
     },
     {
-     "texto": "Entre 3,59 y 3,60, que también se llevan un céntimo, casi no pasa: la primera cifra no cambia."
+     "texto": "Entre 3,59 y 3,60, que también se llevan un céntimo, no se notó: la primera cifra no cambia."
     }
    ],
    "pregunta": {
@@ -1009,7 +1017,7 @@
      "texto": "Las que tiene de más frente a ocho letras minúsculas al azar. Y se recuerda mejor."
     },
     {
-     "texto": "El azar es la clave: un refrán o la letra de una canción no valen."
+     "texto": "El azar es la clave: un refrán no vale. Para lo importante, la EFF, que publica esa lista, aconseja seis palabras."
     }
    ],
    "pregunta": {
@@ -1054,8 +1062,8 @@
    },
    "fuentes": [
     {
-     "texto": "INCIBE, Ayuda en ciberseguridad",
-     "enlace": "https://www.incibe.es/ciudadania"
+     "texto": "INCIBE, «Cómo comprobar si un enlace es malicioso»",
+     "enlace": "https://www.incibe.es/sites/default/files/docs/como-comprobar-enlace-malicioso.pdf"
     }
    ]
   },
@@ -1085,8 +1093,8 @@
    },
    "fuentes": [
     {
-     "texto": "Let's Encrypt, «How It Works»",
-     "enlace": "https://letsencrypt.org/how-it-works/"
+     "texto": "Let's Encrypt, sobre webs falsas con certificado, 2015",
+     "enlace": "https://letsencrypt.org/2015/10/29/phishing-and-malware.htm"
     }
    ]
   },
@@ -1117,7 +1125,7 @@
    "fuentes": [
     {
      "texto": "OWASP, «Credential Stuffing»",
-     "enlace": "https://owasp.org/www-community/attacks/Credential_stuffing"
+     "enlace": "https://community.owasp.org/attacks/Credential_stuffing"
     }
    ]
   },
@@ -1149,6 +1157,10 @@
     {
      "texto": "FIDO Alliance, «Passkeys»",
      "enlace": "https://fidoalliance.org/passkeys/"
+    },
+    {
+     "texto": "INCIBE, «SIM swapping: cómo evitar esta estafa»",
+     "enlace": "https://www.incibe.es/ciudadania/blog/sim-swapping-como-evitar-esta-estafa"
     }
    ]
   },
@@ -1179,7 +1191,7 @@
    "fuentes": [
     {
      "texto": "Apple, «Gestionar los metadatos de ubicación en Fotos»",
-     "enlace": "https://support.apple.com/es-es/guide/personal-safety/ips0d7a5df82/web"
+     "enlace": "https://support.apple.com/guide/personal-safety/ips0d7a5df82"
     }
    ]
   },
