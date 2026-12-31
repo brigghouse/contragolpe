@@ -32,12 +32,12 @@ extension Font {
 /// Texto de cartel más grande que los estilos del sistema, pero que también crece con ellos.
 struct TextoCartel: View {
     let texto: String
-    @ScaledMetric(relativeTo: .largeTitle) private var medida: CGFloat
+    @ScaledMetric private var medida: CGFloat
     init(_ texto: String, _ medida: CGFloat = 48) { self.texto = texto; _medida = ScaledMetric(wrappedValue: medida, relativeTo: .largeTitle) }
 
     var body: some View {
         Text(texto)
-            .font(.system(size: min(medida, 76), weight: .heavy).width(.condensed))
+            .font(.system(size: min(medida, 96), weight: .heavy).width(.condensed))
             .lineSpacing(-2)
             .minimumScaleFactor(0.6)
             .fixedSize(horizontal: false, vertical: true)
