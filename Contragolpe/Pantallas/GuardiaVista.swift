@@ -47,7 +47,7 @@ struct GuardiaVista: View {
                 } header: {
                     Text("Cómo se pone")
                 } footer: {
-                    Text("Hay que repetirlo con cada app. Los nombres pueden cambiar un poco según tu versión de iOS. Para quitarla, borra la automatización en Atajos.")
+                    Text("Hay que repetirlo con cada app. Salta al tocar su icono o un enlace; si vuelves a ella desde el selector de apps, iOS no avisa. Los nombres pueden cambiar un poco según tu versión de iOS. Para quitarla, borra la automatización en Atajos.")
                 }
                 Section {
                     Button("Probar cómo queda") { estado.recibir(.otra) }.accessibilityIdentifier("guardia.probar")
