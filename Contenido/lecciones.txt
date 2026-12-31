@@ -1,4 +1,4 @@
-## redes | Cómo te enganchan | hook
+## redes | Cómo te enganchan | infinity
 # scroll-infinito | ¿Quién inventó que nunca se acabe?
 - Antes, las webs tenían páginas. Al llegar abajo había que pulsar «Siguiente», y en ese hueco podías parar.
 = 2006 | Ese año, el diseñador Aza Raskin ideó el scroll infinito: el contenido se carga solo y el final desaparece.

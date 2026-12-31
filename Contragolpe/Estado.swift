@@ -94,7 +94,7 @@ final class Estado {
             p.contestar(l.id, bien: true, ahora: .now.addingTimeInterval(-86_400 * Double(1 + i % 6)))
         }
         for l in biblioteca.lecciones.suffix(3) { p.contestar(l.id, bien: true, ahora: .now) }
-        for i in 0..<18 {
+        for i in (0..<18).reversed() {
             let app: AppVigilada = i % 3 == 0 ? .tiktok : .instagram
             let f = Date.now.addingTimeInterval(-Double(i) * 30_000)
             p.recibir(app, ahora: f); p.decidir(entrar: i % 3 == 1, app: app, ahora: f)

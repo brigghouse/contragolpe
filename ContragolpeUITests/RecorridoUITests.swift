@@ -16,8 +16,10 @@ final class RecorridoUITests: XCTestCase {
     private func que(_ app: XCUIApplication, _ id: String) -> XCUIElement { app.descendants(matching: .any).matching(identifier: id).firstMatch }
     private func toca(_ app: XCUIApplication, _ id: String, bajando: Int = 0) {
         let e = que(app, id)
-        XCTAssertTrue(e.waitForExistence(timeout: 20), "No sale \(id)")
-        for _ in 0..<bajando where !e.isHittable { app.swipeUp() }
+        // En una lista larga, lo de abajo no existe hasta que se baja.
+        if bajando == 0 { XCTAssertTrue(e.waitForExistence(timeout: 20), "No sale \(id)") }
+        for _ in 0..<bajando where !(e.exists && e.isHittable) { app.swipeUp() }
+        XCTAssertTrue(e.waitForExistence(timeout: 5), "No sale \(id) al bajar")
         e.tap()
     }
     private func leer(_ app: XCUIApplication, _ nombre: String? = nil) {
@@ -72,7 +74,8 @@ final class RecorridoUITests: XCTestCase {
         XCTAssertTrue(que(app, "hoy.balance").waitForExistence(timeout: 30))
         foto("hoy")
         app.tabBars.buttons["Temas"].tap(); foto("temas")
-        toca(app, "tema.dinero"); foto("tema")
+        toca(app, "tema.dinero")
+        XCTAssertTrue(app.switches.firstMatch.waitForExistence(timeout: 5)); sleep(1); foto("tema")
         app.tabBars.buttons["Guardia"].tap(); foto("guardia")
         toca(app, "guardia.probar", bajando: 3)
         XCTAssertTrue(que(app, "golpe.app").waitForExistence(timeout: 10))

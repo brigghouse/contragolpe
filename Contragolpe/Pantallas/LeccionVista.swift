@@ -48,7 +48,9 @@ struct LeccionVista: View {
                     Capsule().fill(cartel.tinta.opacity(i <= paso ? 1 : 0.25)).frame(height: 5)
                 }
             }
+            .opacity(cierre == nil ? 1 : 0)
             .accessibilityElement()
+            .accessibilityHidden(cierre != nil)
             .accessibilityLabel("Paso \(paso + 1) de \(pasos)")
             if sesion.app == nil {
                 Button { cerrar() } label: { Image(systemName: "xmark").font(.headline).frame(width: 44, height: 44) }
@@ -81,7 +83,7 @@ struct LeccionVista: View {
             let c = l.cartas[paso - 1]
             VStack(alignment: .leading, spacing: 14) {
                 if let d = c.dato { TextoCartel(d, 84) }
-                Text(c.texto).font(.title2.weight(.semibold)).lineSpacing(3)
+                Text(c.texto).font(.title.weight(.semibold)).lineSpacing(3)
             }
             .accessibilityElement(children: .combine)
         } else {
@@ -135,7 +137,9 @@ struct LeccionVista: View {
             .contentShape(.rect)
         }
         .buttonStyle(.plain)
-        .disabled(elegida != nil)
+        // Sin `disabled`: apagaría los colores justo cuando hay que ver cuál era la buena.
+        .allowsHitTesting(elegida == nil)
+        .accessibilityRemoveTraits(elegida == nil ? [] : .isButton)
         .accessibilityIdentifier(r == l.pregunta.correcta ? "respuesta.buena" : "respuesta.otra")
         .accessibilityValue(buena ? "Correcta" : mala ? "Tu respuesta, incorrecta" : "")
     }
