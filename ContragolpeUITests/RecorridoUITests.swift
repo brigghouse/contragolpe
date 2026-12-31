@@ -86,9 +86,10 @@ final class RecorridoUITests: XCTestCase {
         XCTAssertTrue(que(app, "hoy.balance").waitForExistence(timeout: 30))
         foto("oscuro hoy")
         toca(app, "hoy.ajustes")
-        XCTAssertTrue(que(app, "ajustes.borrar").waitForExistence(timeout: 10))
+        XCTAssertTrue(app.navigationBars["Ajustes"].waitForExistence(timeout: 10))
         foto("oscuro ajustes")
-        toca(app, "ajustes.borrar", bajando: 2)
+        // Es la última fila: hasta que se baja, no existe.
+        toca(app, "ajustes.borrar", bajando: 4)
         XCTAssertTrue(app.alerts.firstMatch.waitForExistence(timeout: 5))
     }
 
