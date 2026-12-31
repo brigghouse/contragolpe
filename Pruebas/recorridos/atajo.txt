@@ -1,21 +1,58 @@
 # La automatización de verdad, montada en la app Atajos del simulador como en el iPhone.
-abre -sinBienvenida
+# «App» sale detrás de la barra de búsqueda: hay que bajar antes de tocarla.
+abre -limpio -sinBienvenida
 url shortcuts://create-automation
+espera Momento del día
+baja
+mira
 toca Cuando se abra o se cier
-espera Ejecutar inmediatamente
-toca Ejecutar inmediatamente
+mira
+captura disparador
 toca Seleccionar
 mira
-toca Recordatorios
+quiza Recordatorios
 mira
+captura apps
 toca @352,95
 mira
-toca @320,85
+toca Ejecutar inmediatamente
 mira
+captura inmediatamente
+quiza Siguiente
+mira
+captura siguiente
 toca Crear nuevo atajo
+mira
+captura editor
+quiza Buscar acciones
 mira
 escribe Buscar acciones = contragolpe
 mira
+captura buscar
 toca Dar un contragolpe
 mira
 captura accion
+toca App
+mira
+captura elegir
+toca Otra app
+mira
+captura elegida
+toca @352,95
+mira
+captura guardada
+icono Recordatorios
+pausa 10
+mira
+captura salta
+espera golpe.app
+toca golpe.si
+espera golpe.cierre
+captura dentro
+# Con el pase puesto, la segunda vez no sale nada.
+icono Recordatorios
+pausa 15
+mira
+captura con pase
+falta golpe.app
+falta golpe.cierre
