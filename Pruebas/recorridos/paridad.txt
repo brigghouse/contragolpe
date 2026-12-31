@@ -1,0 +1,7 @@
+abre
+quiza bienvenida.ver
+toca Temas
+captura temas
+toca Hoy
+toca hoy.ajustes
+captura ajustes

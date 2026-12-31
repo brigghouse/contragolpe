@@ -1,0 +1,8 @@
+# La automatización de verdad, montada en la app Atajos del simulador como en el iPhone.
+abre -sinBienvenida
+url shortcuts://create-automation
+mira
+quiza Continuar
+toca App
+mira
+captura condicion

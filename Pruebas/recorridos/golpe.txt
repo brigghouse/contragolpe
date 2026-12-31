@@ -1,0 +1,16 @@
+abre -limpio -sinBienvenida -golpe instagram
+espera golpe.app
+captura golpe
+toca golpe.si
+espera golpe.cierre
+captura dentro
+toca golpe.cerrar
+abre -limpio -sinBienvenida -golpe tiktok
+fondo 4
+espera golpe.app
+memoria
+toca golpe.no
+espera golpe.cierre
+aspecto dark
+letra accessibility-extra-extra-extra-large
+captura cierre con letra maxima
