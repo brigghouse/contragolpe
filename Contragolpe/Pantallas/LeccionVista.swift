@@ -119,14 +119,16 @@ struct LeccionVista: View {
         let buena = elegida != nil && r == l.pregunta.correcta
         let mala = elegida == r && !buena
         return Button {
+            // VoiceOver puede pulsarla aunque no reciba toques: se contesta una sola vez.
+            guard elegida == nil else { return }
             elegida = r
             estado.contestar(l, bien: r == l.pregunta.correcta)
         } label: {
             HStack(alignment: .firstTextBaseline, spacing: 12) {
                 Text(r).font(.body.weight(.semibold)).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
-                if buena { Image(systemName: "checkmark").fontWeight(.heavy) }
-                if mala { Image(systemName: "xmark").fontWeight(.heavy) }
+                if buena { Image(systemName: "checkmark").fontWeight(.heavy).accessibilityHidden(true) }
+                if mala { Image(systemName: "xmark").fontWeight(.heavy).accessibilityHidden(true) }
             }
             .padding(16)
             .frame(maxWidth: .infinity, minHeight: 56, alignment: .leading)
